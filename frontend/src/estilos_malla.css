@@ -1,0 +1,94 @@
+/* Malla: el mapa de troncales. Identidad de Cuidadores (rojo, amarillo, negro, verde y Nunito Sans). */
+
+/* La vista sale del ancho del celular para que el mapa respire en escritorio */
+.malla-ancho { width: min(1140px, calc(100vw - 32px)); position: relative; left: 50%; transform: translateX(-50%); }
+.malla-intro { max-width: 680px; line-height: 1.45; }
+.malla-h2 { font-size: 20px; font-weight: 900; margin: 22px 0 6px; }
+.malla-h3 { font-size: 15px; font-weight: 900; margin: 16px 0 6px; }
+
+/* Tu próxima parada */
+.malla-proxima { display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; }
+.malla-proxima-txt { flex: 1 1 280px; }
+.malla-proxima h2 { margin: 8px 0 2px; font-size: 22px; font-weight: 900; }
+.malla-tema { font-weight: 700; }
+
+.malla-resumen { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 16px; font-size: 14px; margin: 4px 2px 8px; }
+.malla-leyenda { display: inline-flex; flex-wrap: wrap; gap: 4px 14px; color: var(--gris); font-size: 13px; }
+.malla-leyenda > span { display: inline-flex; align-items: center; gap: 5px; }
+
+/* El mapa: en el celular se desliza; en escritorio cabe completo */
+.malla-mapa { background: var(--blanco); border-radius: var(--radio); overflow-x: auto; -webkit-overflow-scrolling: touch;
+  box-shadow: 0 1px 0 rgba(0,0,0,.04), 0 6px 18px rgba(32,39,41,.06); }
+.malla-svg { display: block; width: 100%; min-width: 1120px; height: auto; font-family: inherit; }
+.malla-pista { display: none; font-size: 12.5px; color: var(--gris); margin: 6px 2px 0; }
+@media (max-width: 1140px) { .malla-pista { display: block; } }
+
+.malla-svg-est { font-size: 12.5px; font-weight: 600; fill: var(--negro); }
+.malla-svg-est.fuerte { font-weight: 900; }
+.malla-svg-est.portal { font-weight: 900; font-style: normal; }
+.malla-svg-troncal { font-size: 15px; font-weight: 900; }
+.malla-svg-enfoque { font-size: 11.5px; font-weight: 700; fill: var(--gris); }
+.malla-svg-p { font-size: 14px; font-weight: 900; }
+.malla-est { cursor: pointer; outline: none; }
+.malla-est:hover circle:not(.malla-pulso), .malla-est:focus-visible circle:not(.malla-pulso) { filter: drop-shadow(0 0 3px rgba(32,39,41,.45)); }
+.malla-est:focus-visible .malla-svg-est { text-decoration: underline; }
+.malla-pulso { fill: none; stroke: var(--rojo); stroke-width: 3; stroke-dasharray: 5 4; transform-box: fill-box; transform-origin: center;
+  animation: malla-gira 6s linear infinite; }
+@keyframes malla-gira { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .malla-pulso { animation: none; } }
+
+/* Detalle de la estación */
+.malla-ancla { scroll-margin-top: 12px; }
+.malla-detalle { border-left: 8px solid var(--negro); }
+.malla-detalle-cab { display: flex; justify-content: space-between; gap: 10px; align-items: flex-start; }
+.malla-detalle h2 { font-size: 24px; font-weight: 900; margin: 4px 0 0; }
+.malla-detalle-tema { font-size: 17px; font-weight: 800; margin: 2px 0 8px !important; }
+.malla-cerrar { border: 0; background: var(--gris-claro); width: 34px; height: 34px; border-radius: 50%; font-size: 22px; line-height: 1; cursor: pointer; flex: none; }
+.malla-chips { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.malla-estado { font-size: 12px; font-weight: 900; padding: 4px 10px; border-radius: 999px; background: var(--gris-claro); }
+.malla-estado.hecha { background: var(--verde); color: var(--blanco); }
+.malla-estado.en_curso { background: var(--amarillo); color: var(--negro); }
+.malla-acciones { display: flex; flex-wrap: wrap; gap: 10px; margin: 12px 0 4px; }
+.malla-material { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.malla-material li { display: flex; gap: 10px; align-items: flex-start; background: var(--gris-claro); border-radius: 12px; padding: 10px 12px; }
+.malla-material small { display: block; color: var(--gris); font-size: 12px; overflow-wrap: anywhere; margin-top: 2px; }
+.malla-material em { font-style: normal; font-weight: 800; color: var(--negro); }
+.malla-mat-tipo { flex: none; font-size: 11px; font-weight: 900; border-radius: 6px; padding: 3px 7px; background: var(--rojo); color: var(--blanco); }
+.malla-mat-tipo.clase { background: var(--negro); }
+
+/* Avance por troncal */
+.malla-troncales { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px; }
+.malla-tarjeta { text-align: left; background: var(--blanco); border: 0; border-top: 7px solid var(--negro); border-radius: 14px; padding: 12px 14px;
+  display: flex; flex-direction: column; gap: 4px; cursor: pointer; box-shadow: 0 1px 0 rgba(0,0,0,.04), 0 6px 18px rgba(32,39,41,.06); }
+.malla-tarjeta.activa { outline: 3px solid var(--negro); }
+.malla-tnombre { font-weight: 900; font-size: 16px; margin: 0; }
+.malla-tenfoque { font-size: 13px; color: var(--gris); line-height: 1.3; min-height: 34px; }
+.malla-barra { height: 9px; background: var(--gris-claro); border-radius: 999px; overflow: hidden; margin-top: 4px; }
+.malla-barra > span { display: block; height: 100%; border-radius: 999px; }
+.malla-tcifra { font-size: 13px; font-weight: 800; }
+.malla-tver { font-size: 12.5px; font-weight: 900; color: var(--rojo); }
+
+/* Una troncal en lista (lectura cómoda en el celular) */
+.malla-ruta ol { list-style: none; margin: 10px 0 0; padding: 0; position: relative; }
+.malla-ruta ol::before { content: ""; position: absolute; left: 16px; top: 14px; bottom: 14px; width: 6px; border-radius: 3px; background: var(--linea); }
+.malla-ruta li { position: relative; }
+.malla-paso { width: 100%; display: flex; align-items: center; gap: 10px; text-align: left; background: none; border: 0; padding: 6px 4px 6px 0; border-radius: 10px; cursor: pointer; }
+.malla-paso:hover, .malla-paso.activa { background: var(--gris-claro); }
+.malla-paso svg { flex: none; position: relative; }
+.malla-paso small { display: block; color: var(--gris); font-size: 12.5px; }
+.malla-aqui { margin-left: 6px; font-size: 9.5px; padding: 2px 7px; vertical-align: 2px; }
+
+.malla-nota p { font-size: 13.5px; }
+
+/* Acceso desde el inicio */
+.malla-acceso { width: 100%; display: flex; align-items: center; gap: 12px; text-align: left; border: 0; cursor: pointer; }
+.malla-acceso b { display: block; font-size: 18px; font-weight: 900; }
+.malla-acceso small { display: block; color: var(--gris); font-size: 13px; }
+.malla-acceso-ico { flex: none; width: 48px; height: 48px; border-radius: 14px; background: var(--gris-claro); display: grid; place-items: center; }
+
+@media (max-width: 480px) {
+  .malla-proxima h2 { font-size: 19px; }
+  .malla-proxima .btn { width: 100%; }
+  .malla-troncales { grid-template-columns: 1fr 1fr; }
+  .malla-tenfoque { min-height: 0; }
+}
