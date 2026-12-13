@@ -1,4 +1,4 @@
-/* Malla: el mapa de troncales. Identidad de Cuidadores (rojo, amarillo, negro, verde y Nunito Sans). */
+/* Malla: la malla curricular como un mapa de transporte. Identidad de Cuidadores (rojo, amarillo, negro, verde y Nunito Sans). */
 
 /* La vista sale del ancho del celular para que el mapa respire en escritorio */
 .malla-ancho { width: min(1140px, calc(100vw - 32px)); position: relative; left: 50%; transform: translateX(-50%); }
@@ -10,7 +10,6 @@
 .malla-proxima { display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; }
 .malla-proxima-txt { flex: 1 1 280px; }
 .malla-proxima h2 { margin: 8px 0 2px; font-size: 22px; font-weight: 900; }
-.malla-tema { font-weight: 700; }
 
 .malla-resumen { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 16px; font-size: 14px; margin: 4px 2px 8px; }
 .malla-leyenda { display: inline-flex; flex-wrap: wrap; gap: 4px 14px; color: var(--gris); font-size: 13px; }
@@ -42,7 +41,6 @@
 .malla-detalle { border-left: 8px solid var(--negro); }
 .malla-detalle-cab { display: flex; justify-content: space-between; gap: 10px; align-items: flex-start; }
 .malla-detalle h2 { font-size: 24px; font-weight: 900; margin: 4px 0 0; }
-.malla-detalle-tema { font-size: 17px; font-weight: 800; margin: 2px 0 8px !important; }
 .malla-cerrar { border: 0; background: var(--gris-claro); width: 34px; height: 34px; border-radius: 50%; font-size: 22px; line-height: 1; cursor: pointer; flex: none; }
 .malla-chips { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
 .malla-estado { font-size: 12px; font-weight: 900; padding: 4px 10px; border-radius: 999px; background: var(--gris-claro); }
