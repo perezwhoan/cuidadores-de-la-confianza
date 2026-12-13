@@ -29,6 +29,7 @@ backend/   Python + FastAPI + SQLAlchemy
            ├─ rutas_malla.py     Malla: la ruta de estudio como mapa de troncales (datos en data/malla.json)
            ├─ rutas_buscador.py  buscador del Manual con sinónimos, registro agregado y alerta roja
            ├─ rutas_amador.py    Amador, el embajador: chat para situaciones difíciles anclado en el protocolo
+           ├─ croma.py           verificación de normas en fuentes oficiales con Croma (MCP), con tarjeta «por verificar» sin token
            ├─ ia.py / ia_asistentes.py   proveedor de IA intercambiable con respaldo local
            └─ indicadores.py     los 4 indicadores del reto y fichas CSV/JSON
 api/       entrada para Vercel (monta la API en /api)

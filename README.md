@@ -23,7 +23,7 @@ Los insumos de la Secretaría muestran dónde está la brecha. **Falla la aplica
 
 ## La idea: no es más trabajo, es una reconfiguración del trabajo
 
-Una sola plataforma, en tres niveles que ya existen en el Distrito:
+Una sola plataforma, **lista para Azure y Microsoft 365**, en tres niveles que ya existen en el Distrito:
 
 | Nivel | Quién | Qué hace en el Portal |
 |---|---|---|
@@ -59,8 +59,8 @@ Es la persona que atiende: en ventanilla, en la línea, en el territorio o en un
 | Puerta | Qué resuelve | Cómo funciona |
 |---|---|---|
 | **Guías** | *«Sé que hay un protocolo, pero no me acuerdo de los pasos».* El Manual v3 tiene 25 protocolos; nadie se los sabe de memoria. | Cada protocolo, paso a paso: qué hacer, qué no hacer y en qué página del Manual está. Se llega desde el buscador, desde Amador o desde una práctica. |
-| **Malla** | *«Me dan clases sueltas y no sé cuál es el plan completo».* Hoy los contenidos no tienen una ruta visible. | La malla curricular dibujada como un mapa de troncales de TransMilenio (malla curricular y malla vial). Cada **troncal** es un enfoque, cada **estación** un tema y cada **portal** una sesión presencial o en vivo. Lo que la persona ya hizo queda relleno, así ve sus huecos. Arriba le aparece **«Tu próxima parada»**, con el motivo. Cada estación trae su material: el PDF y la clase grabada, que en producción vendrían de SharePoint. |
-| **Amador, el embajador** | *«Tengo a un ciudadano gritándome ahora mismo».* La capacitación no está en el momento difícil. | Un chat que responde corto: **qué hacer ya, qué decir, qué evitar y a dónde remitir**, siempre anclado en el protocolo del Manual que aplica, con el enlace a su guía. Si detecta una emergencia, muestra el 123; si la persona servidora está estresada, le ofrece Respira. **La conversación no se guarda.** Amador es también el avatar del cuidador al máximo: cada logro lo acerca a «ser Amador». |
+| **Malla** | *«Me dan clases sueltas y no sé cuál es el plan completo».* Hoy los contenidos no tienen una ruta visible. | La malla curricular dibujada como un mapa de líneas de transporte (malla curricular y malla vial). Cada **troncal** es un enfoque (La base, Lo técnico, Inclusión, Lo socioemocional y Lo estratégico), cada **estación** es el tema de una clase («Personas alteradas», «Lenguaje claro») y cada **portal** es una sesión presencial o en vivo («Laboratorio Emocional», «Miércoles de Servicio»). Lo que la persona ya hizo queda relleno, así ve sus huecos. Arriba le aparece **«Tu próxima parada»**, con el motivo. Cada estación trae su material: el PDF y la clase grabada, que en producción vendrían de SharePoint. |
+| **Amador, el embajador** | *«Tengo a un ciudadano gritándome ahora mismo».* La capacitación no está en el momento difícil. | Un chat que responde corto: **qué hacer ya, qué decir, qué evitar y a dónde remitir**, siempre anclado en el protocolo del Manual que aplica, con el enlace a su guía. Si detecta una emergencia, muestra el 123; si la persona servidora está estresada, le ofrece Respira. **La conversación no se guarda.** Si el ciudadano cita una ley o una sentencia, **la verifica con Croma** en la fuente oficial (ver abajo). Amador es también el avatar del cuidador al máximo: cada logro lo acerca a «ser Amador». |
 
 <table>
   <tr>
@@ -75,8 +75,29 @@ Es la persona que atiende: en ventanilla, en la línea, en el territorio o en un
   </tr>
 </table>
 
-<img src="docs/img/06-malla-mapa.jpg" alt="Malla: mapa de troncales con la próxima parada, las estaciones hechas, en curso y por hacer">
-<p align="center"><sub><b>Malla:</b> la ruta de estudio como un mapa de TransMilenio, con «Tu próxima parada»</sub></p>
+<img src="docs/img/06-malla-mapa.jpg" alt="Malla: mapa de troncales por enfoque, con estaciones que llevan el nombre del tema de cada clase">
+<p align="center"><sub><b>Malla:</b> la ruta de estudio como un mapa de líneas, con «Tu próxima parada». Cada estación es el tema de una clase</sub></p>
+
+#### Amador no responde de memoria: verifica con Croma
+
+<table>
+  <tr>
+    <td width="36%"><img src="docs/img/07b-amador-croma.jpg" alt="Amador detecta que el ciudadano mencionó la Ley 1755 de 2015 y muestra la tarjeta Verificar con Croma"></td>
+    <td>
+
+El ciudadano puede citar leyes, decretos o sentencias que el funcionario no conoce («por la Ley 1755 me tiene que responder ya»). **Amador no responde de memoria.**
+
+- **Verifica en la fuente oficial:** consulta la norma con **Croma**, una API de datos oficiales del Estado colombiano (Función Pública, Corte Constitucional, Consejo de Estado, Imprenta Nacional…) conectada a Claude por **MCP**.
+- **Cita de dónde sale:** muestra la norma, qué dice en pocas palabras, la fuente y el enlace.
+- **Dice siempre quién verificó:** «Croma · Función Pública» o «Sin Croma: por verificar».
+
+**Sin conexión con Croma** muestra la tarjeta **«Verificar con Croma»**: qué norma mencionó el ciudadano, qué decirle mientras se confirma y el protocolo del Manual que aplica, sin afirmar el contenido de la norma.
+
+**Cómo se activa:** con las variables `ANTHROPIC_API_KEY` y `CROMA_API_KEY` en el entorno.
+
+</td>
+  </tr>
+</table>
 
 #### El resto de su día
 
@@ -184,7 +205,7 @@ Cada módulo es una pieza que se puede prender o apagar, y cada uno cae en una p
 | **Encuesta antes y después** | Talento Humano (medir el impacto de la capacitación) | PIC | Cambio en la satisfacción (CC-01) | Comité (trimestral) · FURAG |
 | **Buscador y alerta roja** | Gestión del conocimiento · Servicio a las Ciudadanías | Estrategia de servicio · diagnóstico de necesidades del PIC | Temas más buscados y búsquedas sin resultado, agregados | Comité (trimestral) · PIC del año siguiente |
 | **«Me pasó esto» y banco de retos** | Gestión del conocimiento y la innovación | Repositorio de lecciones aprendidas | Banco de casos por temas, que se queda aunque la persona rote | FURAG, preguntas de GCI (anual) |
-| **Amador** | Servicio a las Ciudadanías | Estrategia de servicio (atención) | Protocolos consultados, agregados por entidad y mes | Comité (trimestral) |
+| **Amador y la verificación con Croma** | Servicio a las Ciudadanías · Transparencia y acceso a la información | Estrategia de servicio (atención) | Protocolos y normas consultados, agregados por entidad y mes | Comité (trimestral) |
 | **Respira** | SST: riesgo psicosocial (Decreto 1072; Resoluciones 2646 y 2764). **Cubre también a contratistas** | Plan de trabajo anual del SG-SST | Uso solo agregado; con menos de 5 usos dice «menos de 5» | SG-SST y ARL (anual) |
 | **Insignias, avatar y posición** | Estímulos (Decreto Ley 1567): solo no pecuniarios y con criterios objetivos | Plan de Incentivos | Insumo objetivo para postular: **el Portal propone, la entidad otorga** | Plan de Incentivos (anual) |
 | **Fichas CC-01 a CC-06** | Seguimiento y evaluación («una misma fuente», MIPG v7, p. 183) | Fichas del Plan de Acción Institucional | Los indicadores ya calculados, en CSV | Comité (trimestral) · SEGPLAN · FURAG |
@@ -198,6 +219,24 @@ Cada módulo es una pieza que se puede prender o apagar, y cada uno cae en una p
 **Un caso delicado, los contratistas:** atienden a la ciudadanía, pero el PIC y los incentivos no los cubren. Para ellos, el Portal es una herramienta de servicio y de bienestar emocional (el SG-SST sí los cubre), con reconocimientos solo simbólicos.
 
 ---
+
+## Listo para Azure y Microsoft 365
+
+El Portal está hecho con el stack que acepta el Distrito: Python, React con TypeScript, PostgreSQL, contenedores Docker y API REST. **Cada pieza tiene su servicio de Azure o de Microsoft 365, y se sincroniza con las herramientas que la Secretaría ya usa.**
+
+| Pieza del Portal | En Azure y Microsoft 365 | Qué se cambia |
+|---|---|---|
+| Backend (FastAPI) | **Azure Container Apps** (o AKS) | Nada en el código: el `Dockerfile` viene incluido |
+| Frontend (React) | **Azure Static Web Apps** o un contenedor | Nada: `npm run build` |
+| Base de datos | **Azure Database for PostgreSQL** (Flexible Server) | La variable `DATABASE_URL` (el demo usa SQLite; `docker compose` ya usa PostgreSQL) |
+| Entrada | **Microsoft Entra ID**: la cuenta del trabajo del servidor | En el demo se simula con perfiles de ejemplo |
+| IA de práctica, Amador y plan de sesión | **Azure AI Foundry** (Claude o la familia GPT) | La variable `PROVEEDOR_IA`. Detrás hay la misma interfaz; [el adaptador de Foundry está por terminar] |
+| Material de la Malla (PDF y clases grabadas) y guías | **SharePoint** o **Azure Blob Storage** | Enlaces de ejemplo en `malla.json` |
+| Documentos de cada entidad | **Azure AI Search** | Paquetes de entidad en `backend/data/paquetes` |
+| Tableros e indicadores | **Power BI**, que la Secretaría ya usa | Las fichas CC-01 a CC-06 salen hoy en CSV y JSON |
+| Recordatorios (repasos, próxima parada) | **Microsoft Teams** o el correo de Microsoft 365 | [Por conectar] |
+
+**Cambiar a Azure es configuración, no reescribir el código.** Este repositorio corre hoy en local, en GitHub Codespaces y en Vercel. El despliegue en Azure está diseñado pieza por pieza, en la tabla de arriba y en [docs/ARQUITECTURA.md](docs/ARQUITECTURA.md).
 
 ## Los cuatro indicadores del reto
 
@@ -213,7 +252,8 @@ Cada módulo es una pieza que se puede prender o apagar, y cada uno cae en una p
 - **Cinco flujos:** baja el contenido (Secretaría → entidad → cuidador); el contexto de la entidad alimenta a la IA; sube la experiencia (prácticas, búsquedas, «me pasó esto»); salen los indicadores; y las entidades comparten su misión y sus logros («embajadores del Distrito»).
 - **La IA nunca inventa el protocolo:** parte siempre de un caso oficial del Manual y de la información pública de la entidad. La rúbrica es la del Manual, así que los resultados se comparan entre entidades.
 - **Proveedor intercambiable:** Claude hoy; en producción, Claude o la familia GPT en **Azure AI Foundry**. Si no hay clave o la IA falla, un **motor local** responde y califica con la misma rúbrica, y la app dice quién respondió. El demo nunca se cae.
-- **Stack que acepta el Distrito:** Python (FastAPI) · React con TypeScript · PostgreSQL · Docker · API REST · Microsoft Entra ID para entrar con la cuenta del trabajo · Azure (Container Apps, PostgreSQL Flexible Server, AI Foundry, Blob Storage y conector a Power BI).
+- **Normas verificadas:** Amador consulta Croma por MCP (el conector MCP de la API de Claude) solo cuando el mensaje menciona una norma. Si Croma no responde, sigue sin él y marca la norma «por verificar».
+- **Stack que acepta el Distrito:** ver [Listo para Azure y Microsoft 365](#listo-para-azure-y-microsoft-365).
 
 Detalle técnico en [docs/ARQUITECTURA.md](docs/ARQUITECTURA.md).
 
@@ -247,6 +287,7 @@ cd frontend && npm ci && npm run dev    # http://localhost:5173 (llama a /api y 
 ```
 - **Perfiles de demo:** se escogen en la pantalla de entrada (o con el encabezado `X-Demo-Usuario`; ver `GET /demo/perfiles`). Son Laura Gómez (cuidadora, Movilidad), Andrés Rincón (cuidador, Bomberos), Marcela Duarte y Julián Pardo (enlaces) y el Equipo de Entrenamiento de la Secretaría General. En producción se entra con la cuenta de Microsoft del trabajo (Entra ID).
 - **IA:** con `ANTHROPIC_API_KEY` en el entorno usa Claude (`claude-opus-5-5`, salida estructurada). Sin clave, responde el motor local.
+- **Croma:** con `CROMA_API_KEY` además de la clave de Claude, Amador verifica las normas en la fuente oficial. `GET /salud` dice si está configurado, sin mostrar el token.
 - **Varias copias a la vez:** `API_DESTINO=http://localhost:8010 npm run dev` hace que Vite pase `/api` a otro puerto.
 - **En contenedores:** `docker compose up --build` levanta PostgreSQL, el backend y el frontend.
 
@@ -258,7 +299,7 @@ cd backend && python -m pytest -q tests
 ### Estructura
 ```
 backend/    Python + FastAPI + SQLAlchemy (PostgreSQL en producción, SQLite en el demo)
-            main.py (núcleo) · rutas_malla · rutas_buscador · rutas_amador · rutas_reto · rutas_ia · rutas_bienestar
+            main.py (núcleo) · rutas_malla · rutas_buscador · rutas_amador · croma (verificación de normas) · rutas_reto · rutas_ia · rutas_bienestar
             ia.py / ia_asistentes.py (IA intercambiable con respaldo local) · indicadores.py (fichas CC-01 a CC-06)
             data/ (casos del Manual, malla.json, paquetes de entidad, cifras públicas por entidad)
 frontend/   React + TypeScript (Vite), móvil primero, identidad de Cuidadores
@@ -267,7 +308,7 @@ docs/       Arquitectura y capturas
 docker-compose.yml   PostgreSQL + backend + frontend en contenedores
 ```
 
-**La Malla se edita sin programar:** los nombres de troncales, estaciones y temas están en `backend/data/malla.json` (campos `estacion` y `tema`). Los `id` no se cambian.
+**La Malla se edita sin programar:** los nombres de las troncales, los temas de cada estación y su nombre corto para el mapa están en `backend/data/malla.json` (campos `troncal`, `tema` y `corto`). Los `id` no se cambian.
 
 ---
 
@@ -277,7 +318,8 @@ docker-compose.yml   PostgreSQL + backend + frontend en contenedores
 - **Línea de base ciudadana:** encuestas oficiales de satisfacción entregadas por la Secretaría General para el reto.
 - **Marco normativo:** Manual Operativo del MIPG v7, Decretos 1499 de 2017, 612 de 2018, 221 de 2023 y 1072 de 2015, Decreto Ley 1567 de 1998, Resoluciones 2646 y 2764, y CONPES D.C. 42 de 2026.
 - **Logos** de la Alcaldía Mayor de Bogotá, la Secretaría General y «Cuidadores de la Confianza» (`frontend/src/assets/oficial/`): son de sus titulares y se usan solo para presentar este prototipo en el hackatón. No hacen parte de la licencia del código.
-- **Malla:** usa la metáfora de las troncales de TransMilenio y nombres de lugares de Bogotá, sin su marca ni su logo.
+- **Malla:** usa la metáfora de un mapa de líneas de transporte, sin nombres, marcas ni logos de ningún sistema.
+- **Normas:** con Croma, se consultan en fuentes oficiales del Estado colombiano (Función Pública, Corte Constitucional y otras).
 - **Paquetes de Movilidad y Bomberos:** armados solo con información pública y marcados como ejemplo.
 
 ## Aviso
@@ -287,4 +329,4 @@ Prototipo hecho para el GovTech Hackathon 2026 (Colombia Tech, Open Society y Un
 El código se publica con la [licencia MIT](LICENSE). No cubre los logos ni las fuentes de terceros (ver arriba).
 
 ---
-Hecho por Juan Camilo Pérez Cuervo ([@perezwhoan](https://github.com/perezwhoan)) con el equipo [nombres del equipo] · GovTech Hackathon 2026 · reto Empleabilidad · Cuidadores de la Confianza.
+Hecho por el equipo **BogIA**: Juan Camilo Pérez Cuervo ([@perezwhoan](https://github.com/perezwhoan)), Helmut Rico y Juan Diego Moreno · GovTech Hackathon 2026 · reto Empleabilidad · Cuidadores de la Confianza.
