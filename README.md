@@ -183,13 +183,13 @@ flowchart TD
     I["INSTANCIAS QUE YA EXISTEN<br/>Comité Distrital → Comisión Intersectorial → Comités Sectoriales<br/>→ Comité Institucional de cada entidad (al menos cada 3 meses)"]
     P["PLAN DE ACCIÓN INSTITUCIONAL (31 de enero)<br/>integra el PIC, el Plan de Incentivos, el plan de SST,<br/>la estrategia de servicio y las metas de la política distrital"]
     F["INDICADORES QUE LA ENTIDAD YA TIENE<br/>(fichas técnicas)"]
-    C["PORTAL DE CUIDADORES<br/>una sola fuente que los calcula y los exporta"]
+    C["PORTAL DE CUIDADORES<br/>una sola fuente que calcula esos indicadores y los exporta"]
     R["REPORTES QUE YA EXISTEN<br/>Trimestral: Comité Institucional, seguimiento al plan de acción<br/>Anual: FURAG, PIC en línea (SIDEAP), meta de entidades certificadas"]
-    N --> I --> P --> F
-    C -- "calcula" --> F
-    F --> R
-    C -. "la Secretaría ve todo sin pedir nada" .-> I
+    N --> I --> P --> F --> C --> R
+    style C fill:#E4032F,stroke:#202729,color:#ffffff
 ```
+
+La Secretaría General ve todo sin pedir nada, porque el Portal se monta en la cascada de comités que ya existe.
 
 **La frase oficial que lo respalda:** el Manual Operativo del MIPG v7 pide que **«una misma fuente alimente los diferentes instrumentos»** de seguimiento (p. 183). El Portal es esa fuente para todo lo que es capacitación y servicio.
 
