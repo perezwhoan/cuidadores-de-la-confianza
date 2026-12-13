@@ -1,0 +1,57 @@
+# ─────────────────────────────────────────────────────────────
+# .vercelignore base de Estado X · _seguridad/kit_repo · v1 (10 oct 2026)
+# Qué NO se despliega. Vercel lo respeta también en los deploys desde GitHub.
+#
+# Por qué existe: lo que queda en el repo y no está aquí, Vercel lo
+# publica en una URL. Pasó dos veces con la biblioteca de prompts:
+#   18 sep 2026 · los .js de api/ cayeron en la raíz al subirlos por la web
+#                 y /_estudiantes.js sirvió 171 correos sin login.
+#   21 sep 2026 · /PARA_SUBIR_2026-09-18.md respondía 200 con correos reales.
+# Con estas reglas el error de subida puede repetirse; la fuga, no.
+#
+# Ajusta la primera regla según el sitio:
+#   - Sitio con funciones en api/ y SIN .js propios en la raíz → deja /*.js
+#   - Sitio estático que carga app.js, calculo.js… desde la raíz → bórrala
+# ─────────────────────────────────────────────────────────────
+
+# Un .js suelto en la raíz (lo de api/ que cae mal) no se publica
+/*.js
+
+# Notas, datos y respaldos de la raíz: nunca son parte del sitio
+/*.md
+/*.markdown
+/*.bak
+/*.bak-*
+/*.bak.*
+/*.old
+/*.orig
+/*.xlsx
+/*.xls
+/*.csv
+/*.tsv
+/*.py
+/*.ipynb
+/*.docx
+/*.pptx
+/*.log
+/*.zip
+/_*
+.env
+.env.*
+
+# Carpetas de trabajo
+pruebas/
+tests/
+encuesta/
+design/
+build/
+docs/
+scripts/
+_archivo/
+_no_publicar/
+node_modules/
+.claude/
+.github/
+
+# Propio de este repo
+/docker-compose.yml

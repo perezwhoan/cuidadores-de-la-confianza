@@ -1,0 +1,27 @@
+{
+  "id": "SDM",
+  "sigla": "Movilidad",
+  "nombre": "Secretaría Distrital de Movilidad",
+  "nota": "PAQUETE DE EJEMPLO armado con información pública general para el prototipo del GovTech Hackathon 2026. Lo valida y lo completa el enlace de la entidad.",
+  "mision": "Orienta y lidera la movilidad de Bogotá: tránsito, transporte, seguridad vial y los trámites asociados.",
+  "tramites_frecuentes": [
+    "Consulta y pago de comparendos, con descuentos por curso pedagógico",
+    "Acuerdos de pago de multas",
+    "Impugnación de comparendos y audiencias",
+    "Salida de vehículos de patios",
+    "Trámites de tránsito de vehículos y licencias [verificar cuáles se atienden en cada punto]"
+  ],
+  "situaciones_frecuentes": [
+    "La persona llama por tercera vez por el mismo comparendo y no le han resuelto",
+    "Su vehículo está en patios y necesita sacarlo hoy para trabajar",
+    "No entiende por qué le llegó una fotomulta y cree que es un error",
+    "La plataforma de pagos no le deja terminar el trámite"
+  ],
+  "tono": "Muchas personas llegan molestas o con prisa porque el trámite afecta su trabajo o su dinero.",
+  "canales_prioritarios": ["telefonico", "presencial", "virtual"],
+  "linea_base_encuesta": "Encuesta oficial de satisfacción, canal telefónico (1 sep – 11 dic 2026): trato 3,23 de 5; 45,5 % dice que le resolvieron; 50,0 % recomienda (156 respuestas). Fuente: insumos de la Secretaría General.",
+  "logros_ejemplo": [
+    {"titulo": "Llamadas resueltas al primer contacto", "valor": "[dato de la entidad]", "texto": "Lo que la línea resolvió sin que la persona tuviera que volver a llamar.", "es_ejemplo": true}
+  ],
+  "microcharla": "Qué hace Movilidad, qué trámites resuelve y a dónde remitir a una persona que llega a otra entidad preguntando por un comparendo."
+}

@@ -1,0 +1,26 @@
+# Demo completo en contenedores: PostgreSQL + backend + frontend.
+# La clave de Claude NO va aquí: se pasa como variable de entorno al levantar (ANTHROPIC_API_KEY).
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: cuidadores
+      POSTGRES_USER: cuidadores
+      POSTGRES_PASSWORD: cambiar-en-produccion
+    volumes: ["pg:/var/lib/postgresql/data"]
+  api:
+    build: ./backend
+    environment:
+      DATABASE_URL: postgresql+psycopg://cuidadores:cambiar-en-produccion@db:5432/cuidadores
+      PROVEEDOR_IA: claude
+      CLAUDE_MODEL: claude-opus-5-5
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      CORS_ORIGENES: http://localhost:5173
+    ports: ["8000:8000"]
+    depends_on: [db]
+  web:
+    build: ./frontend
+    ports: ["5173:80"]
+    depends_on: [api]
+volumes:
+  pg: {}

@@ -1,0 +1,523 @@
+[
+  {
+    "id": "C2-01",
+    "protocolo": "2.1 SuperCADE Móvil – Ferias a tu Servicio",
+    "capitulo": "Cap. 2 Canales",
+    "canal_o_poblacion": "Canal presencial itinerante (Ferias a tu Servicio)",
+    "caso_resumen": "María Fernanda, madre cabeza de hogar de 32 años con dos hijos menores, llega a las 9:00 a. m. a la feria y pide orientación sobre Sisbén, subsidios educativos y acceso a salud. Ninguna de las tres cosas la resuelve una sola entidad.",
+    "habilidad": "tecnica",
+    "que_hace_bien_el_servidor": [
+      "Saluda, da la bienvenida y pregunta qué servicios necesita",
+      "Identifica la necesidad y le da el número de carpa de cada entidad competente",
+      "La dirige a tres entidades: Planeación (Sisbén), Educación (subsidios escolares) y Salud (régimen subsidiado)"
+    ],
+    "errores_a_evitar": [
+      "Mandarla a puntos de la Red CADE u oficinas de la entidad para completar el trámite (la feria debe resolverlo en el sitio)",
+      "Llegar tarde, sin identificación visible o sin equipos para tramitar en la feria"
+    ],
+    "fuente": "cap 2, p. 15 (protocolo SuperCADE Móvil, pp. 13-15)"
+  },
+  {
+    "id": "C3-1.1",
+    "protocolo": "1.1 Personas gestantes, lactantes o con niñas/niños de primera infancia",
+    "capitulo": "Cap. 3 Atención diferencial",
+    "canal_o_poblacion": "Gestantes, lactantes, posparto y personas con niños de brazos o hasta 5 años",
+    "caso_resumen": "Un lunes con el SuperCADE lleno, Sofía, de 24 años, llega con su bebé de cuatro meses en coche. Necesita renovar su documento de identidad y sacar un certificado de residencia.",
+    "habilidad": "socioemocional",
+    "que_hace_bien_el_servidor": [
+      "La lleva a la zona de turnos prioritarios y le da turno preferencial",
+      "La ubica en un área cómoda mientras espera",
+      "Es empático y cordial, pregunta si necesita algo antes de empezar",
+      "Agiliza la toma de datos, verifica que entienda cada paso y pregunta si tiene dudas, con escucha activa y sin presionarla"
+    ],
+    "errores_a_evitar": [
+      "Hacerla esperar largo rato en la instalación",
+      "No explicar a quienes esperan que la atención es preferencial y que luego seguirá el orden de turnos"
+    ],
+    "fuente": "cap 3, p. 5-6"
+  },
+  {
+    "id": "C3-1.2",
+    "protocolo": "1.2 Niñas, niños y adolescentes",
+    "capitulo": "Cap. 3 Atención diferencial",
+    "canal_o_poblacion": "Niñas y niños (hasta 12 años) y adolescentes (hasta 18)",
+    "caso_resumen": "Natalia, de 15 años, llega sola al CADE Engativá a preguntar cómo postularse a un subsidio escolar.",
+    "habilidad": "socioemocional",
+    "que_hace_bien_el_servidor": [
+      "Le da prioridad y le pregunta su nombre",
+      "Evita diminutivos y apelativos cariñosos",
+      "Escucha con atención y explica el proceso sin tecnicismos",
+      "Maneja la información con reserva y responde sus preguntas sin invalidarlas",
+      "Se asegura de que se sienta segura y ofrece ayuda adicional"
+    ],
+    "errores_a_evitar": [
+      "Mostrar incredulidad ante lo que dice el menor",
+      "Usar apelativos como chino(a), chiquillo(a), muchachito(a) o cariñosos",
+      "Usar tecnicismos jurídicos o psicológicos",
+      "Contacto físico, encuentros fuera del protocolo o usar sus datos para otros fines"
+    ],
+    "fuente": "cap 3, p. 6-8"
+  },
+  {
+    "id": "C3-1.3",
+    "protocolo": "1.3 Persona habitante de calle",
+    "capitulo": "Cap. 3 Atención diferencial",
+    "canal_o_poblacion": "Habitantes de calle",
+    "caso_resumen": "Rey, de 60 años y habitante de calle, llega al SuperCADE Calle 13: le robaron la cédula, quiere saber si ahí le pueden ayudar y si hay un refugio cerca. Dice que está perdiendo la memoria y no recuerda a dónde ir.",
+    "habilidad": "estrategica",
+    "que_hace_bien_el_servidor": [
+      "Se acerca de forma cordial, lo saluda de puño y le pregunta su nombre",
+      "Le explica claro que ese trámite no es de esa entidad y le indica a dónde ir: Registraduría y Secretaría de Integración Social",
+      "Coordina con otras entidades",
+      "Evita juicios o comentarios sobre su apariencia y lo deja con apoyo para seguir de forma autónoma"
+    ],
+    "errores_a_evitar": [
+      "Llamarlo indigente, desechable o gamín",
+      "Mostrar asco o incomodidad, o comentar su ropa, forma de hablar o higiene",
+      "Preguntar por su pasado o cómo llegó a la calle",
+      "Negarle el saludo cuando extiende la mano",
+      "Imitar su forma de hablar"
+    ],
+    "fuente": "cap 3, p. 8-9"
+  },
+  {
+    "id": "C3-1.4",
+    "protocolo": "1.4 Fuerza Pública",
+    "capitulo": "Cap. 3 Atención diferencial",
+    "canal_o_poblacion": "Personal uniformado, activo o retirado, de Fuerzas Militares y Policía Nacional",
+    "caso_resumen": "Norma Quintana, patrullera de la Policía Nacional y en servicio, llega al CADE Fontibón a hacer el traspaso de su vehículo.",
+    "habilidad": "tecnica",
+    "que_hace_bien_el_servidor": [
+      "La saluda con cortesía y verifica su solicitud",
+      "Le da atención preferencial porque está en servicio y uniformada",
+      "Le explica requisitos y paso a paso del trámite",
+      "Agradece la visita al cerrar y la orienta sobre canales virtual y telefónico"
+    ],
+    "errores_a_evitar": [
+      "Dar prioridad de forma que se menoscabe la atención a otros ciudadanos"
+    ],
+    "fuente": "cap 3, p. 10-11"
+  },
+  {
+    "id": "C3-1.5",
+    "protocolo": "1.5 Veterano de la Fuerza Pública",
+    "capitulo": "Cap. 3 Atención diferencial",
+    "canal_o_poblacion": "Veteranos de la Fuerza Pública (Ley 1979 de 2019), con certificado vigente",
+    "caso_resumen": "José, veterano de la Fuerza Pública, va al SuperCADE Bosa a pedir información sobre beneficios educativos para su hijo.",
+    "habilidad": "tecnica",
+    "que_hace_bien_el_servidor": [
+      "Pide el certificado de veterano y valida que esté vigente",
+      "Registra el ingreso y prioriza su atención",
+      "Lo orienta sobre las rutas de beneficios y le entrega material informativo",
+      "Si el certificado no existe o está vencido, no asigna turno preferencial por esa condición, pero sí si pertenece a otra población preferencial (por ejemplo, persona mayor)"
+    ],
+    "errores_a_evitar": [
+      "Dar turno prioritario sin verificar el certificado",
+      "No explicar con claridad por qué se niega la prioridad cuando la acreditación venció"
+    ],
+    "fuente": "cap 3, p. 11-12"
+  },
+  {
+    "id": "C3-1.6",
+    "protocolo": "1.6 Personas con protección personal (escoltas)",
+    "capitulo": "Cap. 3 Atención diferencial",
+    "canal_o_poblacion": "Personas protegidas y sus escoltas",
+    "caso_resumen": "Andrea, víctima de amenazas con medida de protección de la Unidad Nacional de Protección, llega con su escolta armado a hacer una consulta legal. El esquema de seguridad alerta al personal y a los demás visitantes.",
+    "habilidad": "estrategica",
+    "que_hace_bien_el_servidor": [
+      "Prioriza la atención para que permanezcan poco tiempo",
+      "Pide los documentos del escolta: credencial vigente de la Superintendencia de Vigilancia y permiso de porte autenticado",
+      "Valida el permiso de porte en www.controlarmas.mil.co",
+      "Se coordina con el equipo de seguridad del punto y cierra con cordialidad"
+    ],
+    "errores_a_evitar": [
+      "Dejar que la persona protegida espere mucho (riesgo para ella y para los demás visitantes)",
+      "Aceptar un arma sin verificar el permiso"
+    ],
+    "fuente": "cap 3, p. 13-15"
+  },
+  {
+    "id": "C3-1.7",
+    "protocolo": "1.7 Personas con animales de compañía de apoyo o asistencia",
+    "capitulo": "Cap. 3 Atención diferencial",
+    "canal_o_poblacion": "Personas con animal de asistencia o de apoyo emocional certificado",
+    "caso_resumen": "Laura, ciudadana ciega, llega al SuperCADE Américas con su perro (el caso lo llama de apoyo emocional), con chaleco y correa, a pedir información para actualizar su puntaje del Sisbén. Nota: el Manual mezcla ahí dos categorías (perro guía y de apoyo emocional).",
+    "habilidad": "tecnica",
+    "que_hace_bien_el_servidor": [
+      "La portería verifica requisitos, registra el ingreso y confirma que el animal esté controlado",
+      "Le da turno prioritario e ingreso por la puerta preferencial, no por los torniquetes",
+      "Evita tocar o distraerse con el perro",
+      "La guía a una zona de espera tranquila"
+    ],
+    "errores_a_evitar": [
+      "Tocar, jugar con el animal o distraerse con él",
+      "Hacer pasar al animal por torniquetes",
+      "Dejar al animal en el piso cuando va en guacal (ofrecer una superficie tipo mesa)"
+    ],
+    "fuente": "cap 3, p. 15-18"
+  },
+  {
+    "id": "C3-1.8",
+    "protocolo": "1.8 Población migrante, refugiada y retornada",
+    "capitulo": "Cap. 3 Atención diferencial",
+    "canal_o_poblacion": "Personas migrantes, refugiadas y retornadas",
+    "caso_resumen": "Yuli, mujer venezolana en situación migratoria irregular, llega al SuperCADE Suba a saber si puede acceder a servicios de salud.",
+    "habilidad": "socioemocional",
+    "que_hace_bien_el_servidor": [
+      "La escucha sin juzgar y le explica en detalle sus opciones de regularización y cómo acceder al régimen subsidiado",
+      "Le entrega un volante con la ruta a seguir",
+      "Verifica que entendió pidiéndole que explique el proceso con sus propias palabras"
+    ],
+    "errores_a_evitar": [
+      "Subir el tono, mostrar indiferencia o estereotipar por nacionalidad",
+      "Dar por hecho su condición o necesidad",
+      "Prometer soluciones que no son de su competencia"
+    ],
+    "fuente": "cap 3, p. 19-20"
+  },
+  {
+    "id": "C3-1.9",
+    "protocolo": "1.9 Personas mayores",
+    "capitulo": "Cap. 3 Atención diferencial",
+    "canal_o_poblacion": "Personas mayores de 60 años",
+    "caso_resumen": "María Rodríguez, de 74 años, va a pedir información sobre subsidios distritales. Tiene dificultades visuales y auditivas, y se molesta porque otro visitante en la fila la llamó «abuelita».",
+    "habilidad": "socioemocional",
+    "que_hace_bien_el_servidor": [
+      "Prioriza su atención para evitar una espera larga",
+      "La orienta con lenguaje claro, pausado y respetuoso, sin infantilizar ni ser condescendiente",
+      "Le entrega información impresa en letra grande y verifica que la haya comprendido antes de cerrar",
+      "Pide al equipo de orientación reforzar el mensaje de trato digno sin estereotipos"
+    ],
+    "errores_a_evitar": [
+      "Paternalismo, infantilismo y sexismo en el lenguaje",
+      "Llamarla abuelita, viejo, anciano, cucho o similares (usar «persona mayor»)",
+      "Dirigirse al acompañante en vez de a la persona mayor",
+      "Sobreatender o tomar decisiones por ella"
+    ],
+    "fuente": "cap 3, p. 20-23"
+  },
+  {
+    "id": "C3-1.10",
+    "protocolo": "1.10 Personas con discapacidad",
+    "capitulo": "Cap. 3 Atención diferencial",
+    "canal_o_poblacion": "Personas con discapacidad visual, auditiva, sordoceguera, física, intelectual, psicosocial y múltiple",
+    "caso_resumen": "Laura, sorda de nacimiento y usuaria de Lengua de Señas Colombiana, llega sin cita al CADE Engativá un martes a las 10:30. El funcionario no sabe señas ni tiene intérprete; ella intenta escribir en el celular pero le dicen que espere. Pasan 20 minutos sin que nadie la atienda y se siente ignorada. El Manual presenta la acción correcta.",
+    "habilidad": "tecnica",
+    "que_hace_bien_el_servidor": [
+      "Se mantiene calmado y empático; no grita ni habla más lento (no ayuda a una persona sorda)",
+      "Usa papel y esfero, notas del celular o gestos básicos",
+      "Avisa al coordinador y verifica si hay intérprete virtual o presencial",
+      "Si no hay intérprete, agenda cita prioritaria con intérprete garantizado, la acompaña y le entrega por escrito la información y la fecha y hora",
+      "Cierra con cortesía y entrega material accesible si lo hay"
+    ],
+    "errores_a_evitar": [
+      "Hacerla esperar sin atenderla",
+      "Gritar o hablar más lento",
+      "Aparentar que entendió",
+      "Dirigirse al intérprete o acompañante en vez de a la persona",
+      "Términos como minusválido, inválido o «en condición de discapacidad»"
+    ],
+    "fuente": "cap 3, p. 24-31 (caso, p. 31)"
+  },
+  {
+    "id": "C3-1.11a",
+    "protocolo": "1.11 Comunidad étnica (caso 1)",
+    "capitulo": "Cap. 3 Atención diferencial",
+    "canal_o_poblacion": "Pueblos indígenas, comunidades negras, afrocolombianas, raizales, palenqueras y pueblo Rrom",
+    "caso_resumen": "Amelia, mujer afro de 31 años con discapacidad motriz, espera en un punto de la Red con sus tres hijas. El servidor se refiere a ellas como «negritas». Amelia se enfurece y pide hablar con otra persona.",
+    "habilidad": "socioemocional",
+    "que_hace_bien_el_servidor": [
+      "El coordinador se acerca, ofrece disculpas, la llama por su nombre y asigna a otra persona para continuar",
+      "Le informa los canales para reportar acoso o trato inadecuado y le entrega el contacto de la Secretaría Distrital de la Mujer",
+      "Convoca al equipo a una sesión de refuerzo sobre lenguaje incluyente y prevención de violencias simbólicas"
+    ],
+    "errores_a_evitar": [
+      "Apelativos racializados o diminutivos",
+      "Comentarios, gestos de desagrado o lástima sobre apariencia, vestimenta o prácticas culturales",
+      "Suponer la pertenencia étnica por los rasgos (prima el autorreconocimiento)"
+    ],
+    "fuente": "cap 3, p. 32-35 (caso, p. 35)"
+  },
+  {
+    "id": "C3-1.11b",
+    "protocolo": "1.11 Comunidad étnica (caso 2)",
+    "capitulo": "Cap. 3 Atención diferencial",
+    "canal_o_poblacion": "Pueblos indígenas (lengua nativa)",
+    "caso_resumen": "Palaa, mujer indígena de 45 años, llega con su hijo a un punto de la Red y se comunica en wayuunaiki; no se expresa con fluidez en español. El servidor tiene dificultad para entenderla, algunos usuarios en la fila hacen comentarios despectivos y ella se incomoda y guarda silencio. Su hijo trata de traducir pero no lo logra del todo.",
+    "habilidad": "estrategica",
+    "que_hace_bien_el_servidor": [
+      "Mantiene actitud respetuosa, evita gestos de incomodidad y le pide que siga expresándose en su lengua",
+      "Deja constancia escrita o grabación de la solicitud para traducirla y responder después (Decreto 1166 de 2016)",
+      "El coordinador pide a la fila evitar comentarios irrespetuosos y reafirma su derecho a ser atendida en su lengua",
+      "Gestiona apoyo con un intérprete certificado"
+    ],
+    "errores_a_evitar": [
+      "Apoyarse en el hijo como traductor",
+      "Dejar pasar los comentarios despectivos del público",
+      "Tocar o comentar prendas de vestir o accesorios",
+      "Asumir la pertenencia étnica sin preguntar"
+    ],
+    "fuente": "cap 3, p. 35-36"
+  },
+  {
+    "id": "C3-1.12",
+    "protocolo": "1.12 Víctimas del conflicto armado",
+    "capitulo": "Cap. 3 Atención diferencial",
+    "canal_o_poblacion": "Personas víctimas del conflicto armado interno",
+    "caso_resumen": "Gilberto, víctima del conflicto armado que pertenecía a un resguardo indígena, llega al CADE Patio Bonito enfermo y sin saber qué EPS tiene ni cómo solicitar el Sisbén.",
+    "habilidad": "tecnica",
+    "que_hace_bien_el_servidor": [
+      "Escucha sin prevención ni juicios de valor y garantiza confidencialidad",
+      "Usa lenguaje claro, sin tecnicismos ni falsas expectativas",
+      "Lo dirige al módulo de Sisbén y luego a portabilidad o afiliación a una EPS con cobertura en el Distrito",
+      "Implementa rutas de atención efectivas para restablecer derechos"
+    ],
+    "errores_a_evitar": [
+      "Preguntar por los hechos victimizantes (es acción con daño)",
+      "Tratarlo con lástima o inferioridad",
+      "Tomar como personal su hostilidad o inconformismo",
+      "Opinar sin documentarse antes"
+    ],
+    "fuente": "cap 3, p. 37-41 (caso, p. 40)"
+  },
+  {
+    "id": "C3-1.13",
+    "protocolo": "1.13 Personas campesinas",
+    "capitulo": "Cap. 3 Atención diferencial",
+    "canal_o_poblacion": "Campesinas y campesinos",
+    "caso_resumen": "Rosaura, de Sumapaz, va al SuperCADE Manitas a actualizar su cédula, que perdió en la vereda donde tiene su cultivo. No sabía que debía hacer un pago anticipado y sacar cita previa en la Registraduría. Nota: el caso del Manual la nombra Rosaura y luego María.",
+    "habilidad": "tecnica",
+    "que_hace_bien_el_servidor": [
+      "La escucha con atención y la llama por su nombre, con lenguaje claro",
+      "No muestra desagrado ni burla por su vestimenta (sombrero, ruana, botas de caucho)",
+      "Pregunta vereda, finca, vía principal, kilómetro y un lugar de referencia",
+      "Averigua si tiene señal de celular o internet y por qué medio es mejor contactarla",
+      "Verifica que la información quedó clara, pues viene de lejos"
+    ],
+    "errores_a_evitar": [
+      "Confundir campesino con rural",
+      "Burlas o gestos de incomodidad por la ropa",
+      "Dar por hecho que tiene internet o celular",
+      "No aclarar términos locales que no entiende"
+    ],
+    "fuente": "cap 3, p. 41-42"
+  },
+  {
+    "id": "C3-1.14",
+    "protocolo": "1.14 Sectores sociales LGBTI",
+    "capitulo": "Cap. 3 Atención diferencial",
+    "canal_o_poblacion": "Personas lesbianas, gay, bisexuales, trans, de identidades de género diversas e intersexuales",
+    "caso_resumen": "Valentina, mujer trans, va a un punto de atención a un trámite de su subsidio de transporte. Un servidor la nombra y trata en masculino, basándose solo en el nombre registrado en el sistema.",
+    "habilidad": "socioemocional",
+    "que_hace_bien_el_servidor": [
+      "La coordinadora interviene, ofrece disculpas institucionales y asume la atención",
+      "Usa lenguaje incluyente y adapta la comunicación a la identidad de Valentina",
+      "Refuerza el trato digno, da información clara y orienta cómo presentar una queja formal si ella quiere"
+    ],
+    "errores_a_evitar": [
+      "Tratarla en masculino por lo que dice la cédula o el sistema",
+      "Guiarse por el timbre de voz o la apariencia",
+      "Presumir expresiones como «LGBT» o «ustedes»",
+      "Risas, miradas o comentarios sobre personas trans"
+    ],
+    "fuente": "cap 3, p. 43-47 (caso, p. 46)"
+  },
+  {
+    "id": "C3-1.15",
+    "protocolo": "1.15 Enfoque de género",
+    "capitulo": "Cap. 3 Atención diferencial",
+    "canal_o_poblacion": "Mujeres, con enfoque de género",
+    "caso_resumen": "Dayana, joven, va a resolver una inconsistencia en la liquidación de impuestos. Mientras espera, el servidor le dice «mi amor», «preciosa» y «nena» y comenta su aspecto físico. Ella manifiesta incomodidad y pide cambio de servidor.",
+    "habilidad": "socioemocional",
+    "que_hace_bien_el_servidor": [
+      "El coordinador responde con prontitud, asigna a otra persona y escucha activamente a Dayana",
+      "Ofrece disculpas, informa canales para reportar acoso o trato inadecuado y da el contacto de la Secretaría Distrital de la Mujer",
+      "Convoca al equipo a refuerzo sobre lenguaje incluyente y violencias simbólicas"
+    ],
+    "errores_a_evitar": [
+      "Diminutivos y piropos",
+      "Comentarios sobre el aspecto físico",
+      "Reforzar estereotipos o actitudes machistas"
+    ],
+    "fuente": "cap 3, p. 47-50 (caso, p. 50)"
+  },
+  {
+    "id": "C3-2.1",
+    "protocolo": "2.1 Violencia contra la mujer y NNAJ",
+    "capitulo": "Cap. 3 Situaciones específicas",
+    "canal_o_poblacion": "Situación específica: sospecha de violencia de género o contra niñas, niños, adolescentes y jóvenes",
+    "caso_resumen": "Isabella pide orientación sobre un trámite, pero muestra temor evidente y su pareja, que está a su lado, controla sus movimientos y sus documentos personales.",
+    "habilidad": "estrategica",
+    "que_hace_bien_el_servidor": [
+      "Escucha con respeto y garantiza un espacio privado",
+      "Identifica con cautela los signos de miedo o control",
+      "Usa una separación justificada (por ejemplo, tomar datos o firmar documentos de forma individual)",
+      "A solas, informa las rutas: Línea 155, Línea Púrpura y Comisaría de Familia si ella lo permite",
+      "Si hay riesgo inminente, activa la Policía (123)",
+      "Registra confidencialmente sin detalles sensibles e informa a su superior"
+    ],
+    "errores_a_evitar": [
+      "Dudar o minimizar el relato",
+      "Revictimizar con preguntas innecesarias o juicios",
+      "Hablar de la situación delante de la pareja",
+      "Entregar a un menor a personas no autorizadas o sospechosas"
+    ],
+    "fuente": "cap 3, p. 51-54"
+  },
+  {
+    "id": "C3-2.2",
+    "protocolo": "2.2 Caída de canales tecnológicos",
+    "capitulo": "Cap. 3 Situaciones específicas",
+    "canal_o_poblacion": "Situación específica: falla de sistemas, línea telefónica o plataformas",
+    "caso_resumen": "Camila llega al CADE Gaitana a actualizar sus datos y, al empezar, se cae el sistema de turnos y las plataformas virtuales.",
+    "habilidad": "tecnica",
+    "que_hace_bien_el_servidor": [
+      "Informa de inmediato la falla temporal",
+      "Ofrece alternativas: esperar el restablecimiento, reprogramar la cita o recibir la respuesta por correo o WhatsApp",
+      "Notifica al líder del punto para registrar la contingencia en la mesa de servicio"
+    ],
+    "errores_a_evitar": [
+      "Dejarla esperando sin explicación",
+      "Culpar al sistema o frases como «esto siempre falla»"
+    ],
+    "fuente": "cap 3, p. 54"
+  },
+  {
+    "id": "C3-2.3",
+    "protocolo": "2.3 Emergencias internas (apagón, evacuación, alerta de seguridad)",
+    "capitulo": "Cap. 3 Situaciones específicas",
+    "canal_o_poblacion": "Situación específica: emergencia interna",
+    "caso_resumen": "En el SuperCADE Calle 13 hay un apagón general y suena una alarma de seguridad. Hay adultos mayores, una madre con dos niños pequeños y una persona con discapacidad visual; algunas personas se alteran y preguntan insistentemente qué pasa.",
+    "habilidad": "estrategica",
+    "que_hace_bien_el_servidor": [
+      "Mantiene la calma y se ubica en un punto visible",
+      "Da instrucciones claras de evacuación por las salidas señalizadas",
+      "Acompaña directamente a personas con movilidad reducida, niños y personas mayores",
+      "Ante la insistencia responde que se sigue el protocolo y se informará cuando haya información oficial"
+    ],
+    "errores_a_evitar": [
+      "Emitir rumores o especulaciones",
+      "Dejar solos a menores, personas con discapacidad o población vulnerable"
+    ],
+    "fuente": "cap 3, p. 55"
+  },
+  {
+    "id": "C3-2.5",
+    "protocolo": "2.5 Crisis emocional de la ciudadanía",
+    "capitulo": "Cap. 3 Situaciones específicas",
+    "canal_o_poblacion": "Situación específica: persona en crisis emocional",
+    "caso_resumen": "Pablo va por un trámite al SuperCADE Américas, empieza a llorar y muestra síntomas de ansiedad porque pasa por una situación personal delicada.",
+    "habilidad": "socioemocional",
+    "que_hace_bien_el_servidor": [
+      "Le ofrece un espacio privado y usa un tono bajo y pausado",
+      "Valida sus emociones y lo invita a respirar juntos (inhalar 4 s, sostener 4 s, exhalar 6 s, tres veces)",
+      "Pide apoyo especializado si no se calma y no lo deja solo hasta que llegue (123, servicios médicos o su red de apoyo)"
+    ],
+    "errores_a_evitar": [
+      "Tocar o invadir su espacio personal",
+      "Dejarlo solo"
+    ],
+    "fuente": "cap 3, p. 56-57"
+  },
+  {
+    "id": "C3-2.6",
+    "protocolo": "2.6 Sobrecarga emocional del servidor(a)",
+    "capitulo": "Cap. 3 Situaciones específicas",
+    "canal_o_poblacion": "Situación específica: el propio servidor está desbordado",
+    "caso_resumen": "Margarita trabaja en el SuperCADE Manitas en una jornada de alta demanda. Un ciudadano molesto por la demora levanta la voz, desprecia su trabajo y exige solución inmediata; ella se siente tensa, irritada y sin concentración.",
+    "habilidad": "socioemocional",
+    "que_hace_bien_el_servidor": [
+      "Reconoce su estado y pide relevo a un compañero o al coordinador",
+      "Se retira un momento y respira de forma consciente (4-4-6)",
+      "Recuerda que la molestia no es personal",
+      "Retoma con actitud neutral y voz calmada",
+      "Al final informa a su líder y pide acompañamiento psicosocial"
+    ],
+    "errores_a_evitar": [
+      "Culpar al sistema, al equipo o a superiores frente a la ciudadanía",
+      "Frases como «no sé qué hacer» o «esto siempre falla»",
+      "Subir el tono o mostrar molestia visible"
+    ],
+    "fuente": "cap 3, p. 57-58"
+  },
+  {
+    "id": "C3-2.7",
+    "protocolo": "2.7 Personas alteradas",
+    "capitulo": "Cap. 3 Situaciones específicas",
+    "canal_o_poblacion": "Situación específica: persona agresiva, frustrada o desconfiada",
+    "caso_resumen": "Esther, víctima del conflicto, va al Centro de Encuentro a actualizar su Registro Único de Víctimas. Al saber que el trámite puede tardar semanas, levanta la voz, llora y desconfía de la institución. Además dice que está grabando todo con su celular.",
+    "habilidad": "socioemocional",
+    "que_hace_bien_el_servidor": [
+      "Escucha activamente, valida sus emociones y usa frases de contención («entiendo su preocupación, estoy aquí para ayudarle»)",
+      "La invita a un espacio reservado y no discute ni pone excusas",
+      "Explica con claridad el proceso y los tiempos y le da información sobre ayudas disponibles",
+      "No impide ni cuestiona la grabación (el Manual cita el art. 21 de la Ley 1801 de 2016 y el concepto 434291 de 2021 de Función Pública)"
+    ],
+    "errores_a_evitar": [
+      "Frases como «no grite», «tranquila» o «cálmese»",
+      "Debatir quién tiene la razón o justificar errores con excusas",
+      "Prometer lo que no está en sus competencias",
+      "Tomar el reclamo como algo personal"
+    ],
+    "fuente": "cap 3, p. 59-63 (caso, p. 62)"
+  },
+  {
+    "id": "C3-2.8",
+    "protocolo": "2.8 Fallecimiento en punto de atención",
+    "capitulo": "Cap. 3 Situaciones específicas",
+    "canal_o_poblacion": "Situación específica: muerte de una persona en el punto",
+    "caso_resumen": "En el SuperCADE Américas, Ezequiel, ciudadano adulto mayor, colapsa en la sala de espera. Una persona que sabe primeros auxilios lo atiende, pero muere en el lugar.",
+    "habilidad": "estrategica",
+    "que_hace_bien_el_servidor": [
+      "El servidor más cercano activa el protocolo, llama al 123 y avisa al coordinador",
+      "Aísla el área y lleva a la familia a una sala privada para contenerla",
+      "Preserva los objetos personales y colabora con las autoridades para el levantamiento del cuerpo",
+      "Reorganiza la atención de los usuarios y elabora el reporte interno"
+    ],
+    "errores_a_evitar": [
+      "Manipular el cuerpo o los objetos personales",
+      "Especular sobre las causas o dar información médica",
+      "Dejar entrar a personas no autorizadas al área"
+    ],
+    "fuente": "cap 3, p. 63-65"
+  },
+  {
+    "id": "C3-2.9",
+    "protocolo": "2.9 Enfermedades de aparición súbita",
+    "capitulo": "Cap. 3 Situaciones específicas",
+    "canal_o_poblacion": "Situación específica: emergencia médica repentina",
+    "caso_resumen": "En el CADE Toberín, Fernando, mientras espera su turno, presenta dificultad respiratoria repentina y pérdida parcial del conocimiento.",
+    "habilidad": "estrategica",
+    "que_hace_bien_el_servidor": [
+      "La brigadista verifica signos vitales y llama al 123 con ubicación y estado de la persona",
+      "Lo pone en posición de seguridad y le habla para tranquilizarlo",
+      "Despeja el área y apoya a los acompañantes",
+      "Al llegar el equipo médico entrega un reporte verbal y luego registra el evento en el acta interna"
+    ],
+    "errores_a_evitar": [
+      "Aplicar maniobras sin capacitación certificada",
+      "Dar medicamentos o alimentos",
+      "Dejar que se aglomere gente alrededor",
+      "Opinar sobre la causa"
+    ],
+    "fuente": "cap 3, p. 66-68"
+  },
+  {
+    "id": "C3-2.10",
+    "protocolo": "2.10 Personas en estado de embriaguez",
+    "capitulo": "Cap. 3 Situaciones específicas",
+    "canal_o_poblacion": "Situación específica: persona bajo efectos del alcohol",
+    "caso_resumen": "En el SuperCADE 20 de Julio, Alex pregunta por beneficios de Prosperidad Social; no se expresa con claridad, su cuerpo es inestable y muestra signos de embriaguez.",
+    "habilidad": "estrategica",
+    "que_hace_bien_el_servidor": [
+      "Percibe el estado y evalúa que su forma de pedir la información es tranquila (riesgo bajo)",
+      "Le indica que ese servicio solo se atiende por agendamiento y le acompaña a la salida",
+      "Protege al personal y al público en general"
+    ],
+    "errores_a_evitar": [
+      "Intentar retener a la persona por la fuerza",
+      "Confrontar si el riesgo es alto (alejarse, avisar a seguridad o a un superior, y llamar a Policía o emergencias si hay peligro inminente)"
+    ],
+    "fuente": "cap 3, p. 68-69"
+  }
+]

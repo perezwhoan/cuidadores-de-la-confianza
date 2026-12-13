@@ -1,0 +1,93 @@
+/* Frente de IA: chat de práctica, asistente de plan de sesión y banco de retos en temas.
+   Misma identidad de Cuidadores (estilos.css): rojo, amarillo, negro, verde de logro; píldoras con sombra negra. */
+
+/* ---------------------------------------------------------------- chat de práctica */
+.ia-caso h2 { margin-top: 10px; font-size: 19px; }
+.ia-caso p { font-size: 14.5px; }
+
+.ia-estado { position: sticky; top: 0; z-index: 5; display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  background: var(--gris-claro); padding: 8px 0 10px; border-bottom: 2px solid var(--negro); margin-bottom: 4px; }
+.ia-termometro { display: flex; flex-direction: column; gap: 5px; min-width: 0; }
+.ia-termometro-barras { display: flex; gap: 4px; }
+.ia-termometro-barras span { width: 26px; height: 10px; border-radius: 999px; background: #dcdce2; transition: background .4s ease; }
+.ia-termometro-txt { font-size: 13px; }
+.ia-turno { flex: 0 0 auto; font-size: 11px; font-weight: 900; letter-spacing: .5px; text-transform: uppercase; background: var(--negro);
+  color: var(--blanco); border-radius: 999px; padding: 5px 10px; }
+
+.ia-mensajes { display: flex; flex-direction: column; gap: 12px; padding: 12px 0 4px; }
+.ia-fila { display: flex; gap: 8px; align-items: flex-end; max-width: 92%; animation: ia-entra .25s ease both; }
+.ia-fila.yo { align-self: flex-end; justify-content: flex-end; }
+.ia-avatar { flex: 0 0 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; border: 2px solid var(--negro);
+  transition: background .4s ease; align-self: flex-start; }
+.ia-burbuja { background: var(--blanco); border: 2px solid var(--negro); border-radius: 18px 18px 18px 4px; padding: 10px 13px;
+  line-height: 1.4; font-size: 15px; box-shadow: 2px 2px 0 var(--negro); white-space: pre-wrap; overflow-wrap: anywhere; }
+.ia-burbuja.yo { background: var(--rojo); color: var(--blanco); border-color: var(--rojo); border-radius: 18px 18px 4px 18px; box-shadow: 2px 2px 0 var(--negro); }
+.ia-nota { font-size: 12.5px; color: var(--gris); margin: 6px 0 0 4px; line-height: 1.35; }
+.ia-nota b { display: inline-block; font-size: 10.5px; letter-spacing: .5px; text-transform: uppercase; color: var(--negro);
+  background: var(--amarillo-claro); border-radius: 999px; padding: 1px 7px; margin-right: 4px; }
+.ia-escribe { display: flex; gap: 5px; align-items: center; height: 40px; }
+.ia-escribe i { width: 7px; height: 7px; border-radius: 50%; background: var(--negro); opacity: .35; animation: ia-punto 1s infinite ease-in-out; }
+.ia-escribe i:nth-child(2) { animation-delay: .15s; }
+.ia-escribe i:nth-child(3) { animation-delay: .3s; }
+
+.ia-fin { scroll-margin-bottom: 200px; }   /* que el último mensaje no quede bajo la caja de respuesta */
+.ia-redactar { position: sticky; bottom: 0; z-index: 5; background: var(--gris-claro); padding: 10px 0 8px; margin-top: 8px; }
+.ia-redactar textarea { min-height: 84px; font-size: 15px; }
+.ia-acciones { display: flex; justify-content: flex-end; align-items: center; gap: 10px; margin-top: 10px; }
+.ia-acciones .btn:not(.chico) { min-width: 132px; }
+
+.ia-viaje { display: inline-flex; align-items: center; gap: 8px; margin-top: 12px; }
+.ia-viaje span { border: 2px solid var(--negro); border-radius: 999px; padding: 4px 12px; font-weight: 800; font-size: 13px; }
+.ia-releer summary { cursor: pointer; font-weight: 800; }
+.ia-releer .ia-mensajes { padding-top: 8px; }
+
+@keyframes ia-entra { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@keyframes ia-punto { 0%, 80%, 100% { opacity: .25; transform: translateY(0); } 40% { opacity: .9; transform: translateY(-3px); } }
+
+/* ---------------------------------------------------------------- asistente de plan de sesión */
+.ia-plan { border: 2px solid var(--negro); box-shadow: 4px 4px 0 var(--negro); }
+.ia-plan-txt { min-height: 64px; margin: 12px 0 8px; }
+.ia-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+.ia-chip { background: var(--amarillo-claro); border: 1.5px solid var(--amarillo); border-radius: 999px; padding: 6px 11px;
+  font-size: 12.5px; font-weight: 700; cursor: pointer; text-align: left; }
+.ia-chip:hover { border-color: var(--negro); }
+.ia-plan-res { margin-top: 16px; border-top: 2px dashed #d5d5dc; padding-top: 14px; animation: ia-entra .3s ease both; }
+.ia-plan-titulo { background: var(--amarillo); border-radius: 14px; padding: 14px; }
+.ia-plan-h { font-weight: 900; font-size: 20px; line-height: 1.15; letter-spacing: -.3px; margin: 0; }
+.ia-meta { display: flex; flex-wrap: wrap; gap: 6px; }
+.ia-meta span { background: var(--blanco); border-radius: 999px; padding: 4px 10px; font-size: 12.5px; font-weight: 700; }
+.ia-agenda { list-style: none; padding: 0; margin: 14px 0 0; }
+.ia-agenda li { display: flex; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--gris-claro); }
+.ia-agenda li:last-child { border-bottom: 0; }
+.ia-agenda p { margin: 3px 0 0; font-size: 14px; line-height: 1.4; }
+.ia-min { flex: 0 0 52px; height: 52px; border-radius: 50%; background: var(--rojo); color: var(--blanco); display: grid; place-items: center;
+  font-weight: 900; font-size: 16px; box-shadow: 2px 2px 0 var(--negro); }
+.ia-proto { background: var(--gris-claro); border-radius: 10px; padding: 7px 10px; font-size: 13px !important; margin-top: 6px !important; }
+.ia-plan-pie { display: grid; grid-template-columns: 1fr; gap: 10px; margin-top: 12px; }
+.ia-caja { background: var(--gris-claro); border-radius: 14px; padding: 12px; }
+.ia-caja p { font-size: 13.5px; margin: 8px 0 0; }
+.ia-caja ul { margin: 8px 0 0; padding-left: 18px; font-size: 13.5px; }
+.ia-caja li { margin: 3px 0; }
+
+/* ---------------------------------------------------------------- banco de retos en temas */
+.ia-temas-grilla { display: grid; grid-template-columns: 1fr; gap: 12px; margin: 14px 0 10px; }
+.ia-tema { border: 2px solid var(--negro); border-radius: 16px; padding: 14px; background: var(--blanco); box-shadow: 3px 3px 0 var(--negro);
+  border-top-width: 8px; display: flex; flex-direction: column; }
+.ia-tema.tecnico { border-top-color: var(--negro); }
+.ia-tema.humano { border-top-color: var(--rojo); }
+.ia-tema h4 { margin: 10px 0 4px; font-size: 17px; line-height: 1.2; }
+.ia-tema p { margin: 4px 0; font-size: 13.5px; line-height: 1.4; }
+.ia-cuantos { font-weight: 900; font-size: 30px; line-height: 1; text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 4px; }
+.ia-tema.humano .ia-cuantos { color: var(--rojo); }
+.ia-accion { background: var(--amarillo-claro); border-radius: 10px; padding: 7px 10px; }
+.ia-ents { display: flex; flex-wrap: wrap; gap: 5px; margin: 8px 0 4px; }
+.ia-ents span { font-size: 11.5px; font-weight: 800; background: var(--gris-claro); border-radius: 999px; padding: 2px 8px; }
+.ia-tema details { margin-top: auto; padding-top: 6px; font-size: 13px; }
+.ia-tema summary { cursor: pointer; font-weight: 800; color: var(--rojo); }
+.ia-tema details ul { padding-left: 18px; margin: 6px 0 0; }
+
+@media (min-width: 720px) {
+  .ia-plan-pie { grid-template-columns: repeat(3, 1fr); }
+  .ia-temas-grilla { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+}
+@media (prefers-reduced-motion: reduce) { .ia-fila, .ia-plan-res { animation: none; } .ia-escribe i { animation: none; opacity: .5; } }

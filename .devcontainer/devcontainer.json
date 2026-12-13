@@ -1,0 +1,26 @@
+{
+  "name": "Cuidadores de la Confianza (prototipo)",
+  "image": "mcr.microsoft.com/devcontainers/python:1-3.12-bookworm",
+  "features": {
+    "ghcr.io/devcontainers/features/node:1": { "version": "22" }
+  },
+  "postCreateCommand": "pip install --user -r backend/requirements.txt && cd frontend && npm ci",
+  "postStartCommand": "bash .devcontainer/arrancar.sh",
+  "postAttachCommand": "bash .devcontainer/arrancar.sh",
+  "forwardPorts": [5173],
+  "portsAttributes": {
+    "5173": { "label": "Cuidadores (app)", "onAutoForward": "openBrowser" },
+    "8000": { "label": "API (interna)", "onAutoForward": "silent" }
+  },
+  "secrets": {
+    "ANTHROPIC_API_KEY": {
+      "description": "Opcional. Clave de la API de Claude para que la IA adapte y califique las prácticas. Sin clave, la app usa el motor local con la misma rúbrica.",
+      "documentationUrl": "https://docs.claude.com/en/api/overview"
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": ["ms-python.python"]
+    }
+  }
+}

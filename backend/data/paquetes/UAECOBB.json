@@ -1,0 +1,26 @@
+{
+  "id": "UAECOBB",
+  "sigla": "Bomberos",
+  "nombre": "Unidad Administrativa Especial Cuerpo Oficial de Bomberos de Bogotá",
+  "nota": "PAQUETE DE EJEMPLO armado SOLO con información pública general para el prototipo del GovTech Hackathon 2026 (sin datos internos de la entidad). Lo valida y lo completa el enlace de la entidad.",
+  "mision": "Previene y atiende incendios, rescates y emergencias con materiales peligrosos en Bogotá, y promueve la seguridad humana en edificaciones y establecimientos.",
+  "tramites_frecuentes": [
+    "Concepto técnico de seguridad humana y protección contra incendios para establecimientos de comercio",
+    "Revisión de diseños de sistemas de protección contra incendios en proyectos de construcción",
+    "Capacitaciones a comunidad y empresas en prevención y brigadas de emergencia",
+    "Constancias o certificaciones de atención de emergencias [verificar]"
+  ],
+  "situaciones_frecuentes": [
+    "Un comerciante necesita el concepto técnico para poder abrir su local y siente que el trámite se demora",
+    "Una familia que acaba de vivir un incendio pide un documento para su aseguradora",
+    "Una persona no entiende qué es la autorrevisión y cree que le van a cerrar el negocio",
+    "Alguien llega muy afectado después de una emergencia"
+  ],
+  "tono": "La gente llega con urgencia económica (abrir su negocio) o afectada emocionalmente después de una emergencia.",
+  "canales_prioritarios": ["presencial", "virtual", "calle"],
+  "linea_base_encuesta": "Encuesta oficial de satisfacción: canal presencial, trato 5,00 de 5 y 100 % resuelto (65 respuestas); canal virtual, 80,5 % resuelto y 75,6 % recomienda (41 respuestas). Fuente: insumos de la Secretaría General.",
+  "logros_ejemplo": [
+    {"titulo": "Locales que abrieron con su concepto técnico", "valor": "[dato de la entidad]", "texto": "Cada concepto técnico emitido es un negocio que abre de forma segura.", "es_ejemplo": true}
+  ],
+  "microcharla": "Qué hace Bomberos más allá de apagar incendios, qué es el concepto técnico y cómo orientar a un comerciante que pregunta en otra entidad."
+}
