@@ -1,0 +1,1218 @@
+{
+  "nombre": "Malla de Cuidadores de la Confianza",
+  "version": "borrador 1 · 13 dic 2026",
+  "nota": "Para revisar con Helmut: los nombres de estaciones son lugares reales de Bogotá usados como metáfora (malla curricular = malla vial). No es un mapa de TransMilenio ni usa su marca. Para cambiar un nombre, se edita «estacion» o «tema»; el id no se toca.",
+  "aviso_material": "sugerido · se conectaría a SharePoint (sin conexión real en el prototipo)",
+  "ciclos": {
+    "1": "Reconocer el servicio",
+    "2": "Vivir el servicio",
+    "3": "Potenciar el servicio"
+  },
+  "fuentes": [
+    "Manual Distrital de Servicio a la Ciudadanía v3 (26 casos y protocolos)",
+    "Plan Anual de Entrenamiento en Habilidades para el Servicio 2026 (5 temáticas, 3 ciclos)",
+    "Diagnóstico 2024 y Diagnóstico y cronograma 2026 (módulos que deben continuar, lenguaje claro)"
+  ],
+  "troncales": [
+    {
+      "id": "C26",
+      "troncal": "Calle 26",
+      "enfoque": "La base: el Manual y el Modelo de Servicio",
+      "color": "#202729",
+      "ciclo": 1,
+      "descripcion": "Por aquí entra todo el mundo. Lo que todo cuidador necesita antes de tomar cualquier otra troncal.",
+      "estaciones": [
+        {
+          "id": "C26-00",
+          "estacion": "Avenida Jiménez",
+          "tipo": "estacion",
+          "tema": "Bienvenida: el servicio a la ciudadanía",
+          "que_aprendes": "Tu rol como cuidador de la confianza y el Modelo de Servicio a la Ciudadanía del Distrito.",
+          "habilidad": "estrategica",
+          "ciclo": 1,
+          "protocolos": [],
+          "fuente": "Plan Anual de Entrenamiento 2026 (temática): Tendencias / ciclo 1 «Reconocer el servicio»",
+          "material": [
+            {
+              "tipo": "pdf",
+              "titulo": "Guía de la estación: Bienvenida: el servicio a la ciudadanía",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/C26-00.pdf",
+              "sugerido": true
+            },
+            {
+              "tipo": "clase",
+              "titulo": "Clase grabada: Bienvenida: el servicio a la ciudadanía",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/clases/C26-00",
+              "sugerido": true
+            }
+          ]
+        },
+        {
+          "id": "C26-01",
+          "estacion": "Centro Memoria",
+          "tipo": "estacion",
+          "tema": "Política Pública de Servicio a la Ciudadanía",
+          "que_aprendes": "Qué derechos tiene la ciudadanía en cada punto de contacto y qué le debe el Distrito.",
+          "habilidad": "tecnica",
+          "ciclo": 1,
+          "protocolos": [],
+          "fuente": "Diagnóstico 2024 (módulos que deben continuar): Introducción al servicio",
+          "material": [
+            {
+              "tipo": "pdf",
+              "titulo": "Guía de la estación: Política Pública de Servicio a la Ciudadanía",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/C26-01.pdf",
+              "sugerido": true
+            },
+            {
+              "tipo": "clase",
+              "titulo": "Clase grabada: Política Pública de Servicio a la Ciudadanía",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/clases/C26-01",
+              "sugerido": true
+            }
+          ]
+        },
+        {
+          "id": "C26-02",
+          "estacion": "Plaza de la Democracia",
+          "tipo": "estacion",
+          "tema": "Manual v3, parte 1: aspectos generales",
+          "que_aprendes": "Atributos del buen servicio, presentación, saludo, escucha y cierre de cada atención.",
+          "habilidad": "tecnica",
+          "ciclo": 1,
+          "protocolos": [],
+          "fuente": "Manual Distrital de Servicio a la Ciudadanía v3, parte 1",
+          "material": [
+            {
+              "tipo": "pdf",
+              "titulo": "Guía de la estación: Manual v3, parte 1: aspectos generales",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/C26-02.pdf",
+              "sugerido": true
+            },
+            {
+              "tipo": "clase",
+              "titulo": "Clase grabada: Manual v3, parte 1: aspectos generales",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/clases/C26-02",
+              "sugerido": true
+            }
+          ]
+        },
+        {
+          "id": "C26-03",
+          "estacion": "Ciudad Universitaria",
+          "tipo": "estacion",
+          "tema": "Manual v3, parte 2: los enfoques",
+          "que_aprendes": "El enfoque diferencial y de derechos: la puerta a la troncal Américas.",
+          "habilidad": "socioemocional",
+          "ciclo": 1,
+          "protocolos": [],
+          "fuente": "Manual Distrital de Servicio a la Ciudadanía v3, parte 2",
+          "material": [
+            {
+              "tipo": "pdf",
+              "titulo": "Guía de la estación: Manual v3, parte 2: los enfoques",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/C26-03.pdf",
+              "sugerido": true
+            },
+            {
+              "tipo": "clase",
+              "titulo": "Clase grabada: Manual v3, parte 2: los enfoques",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/clases/C26-03",
+              "sugerido": true
+            }
+          ]
+        },
+        {
+          "id": "C26-04",
+          "estacion": "Corferias",
+          "tipo": "estacion",
+          "tema": "Comunicación efectiva y lenguaje claro",
+          "que_aprendes": "Explicar un trámite sin tecnicismos, con frases cortas, y confirmar que la persona entendió.",
+          "habilidad": "tecnica",
+          "ciclo": 1,
+          "protocolos": [],
+          "fuente": "Plan Anual de Entrenamiento 2026 (temática): Comunicación efectiva y lenguaje claro",
+          "material": [
+            {
+              "tipo": "pdf",
+              "titulo": "Guía de la estación: Comunicación efectiva y lenguaje claro",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/C26-04.pdf",
+              "sugerido": true
+            },
+            {
+              "tipo": "clase",
+              "titulo": "Clase grabada: Comunicación efectiva y lenguaje claro",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/clases/C26-04",
+              "sugerido": true
+            }
+          ]
+        },
+        {
+          "id": "C26-P",
+          "estacion": "Portal El Dorado",
+          "tipo": "portal",
+          "tema": "Miércoles de Servicio (en vivo)",
+          "que_aprendes": "La sesión en vivo de cada semana: casos, dudas y gamificación con formadores del equipo de entrenamiento.",
+          "habilidad": null,
+          "modalidad": "en_vivo",
+          "ciclo": 1,
+          "protocolos": [],
+          "fuente": "Plan Anual 2026: modalidades presencial y virtual sincrónica",
+          "material": [
+            {
+              "tipo": "clase",
+              "titulo": "Grabación de la sesión: Miércoles de Servicio (en vivo)",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/portales/C26-P",
+              "sugerido": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CAR",
+      "troncal": "Caracas",
+      "enfoque": "Lo técnico: protocolos por canal",
+      "color": "#1F6FB2",
+      "ciclo": 2,
+      "descripcion": "Cada canal tiene su protocolo. Aquí se practica el que usas todos los días.",
+      "estaciones": [
+        {
+          "id": "CAR-01",
+          "estacion": "Hospital",
+          "tipo": "estacion",
+          "tema": "Canal presencial",
+          "que_aprendes": "Orientación, turnos y atención en el módulo, de la bienvenida al cierre.",
+          "habilidad": "tecnica",
+          "ciclo": 2,
+          "protocolos": [],
+          "fuente": "Manual Distrital de Servicio a la Ciudadanía v3, canal presencial",
+          "material": [
+            {
+              "tipo": "pdf",
+              "titulo": "Guía de la estación: Canal presencial",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/CAR-01.pdf",
+              "sugerido": true
+            },
+            {
+              "tipo": "clase",
+              "titulo": "Clase grabada: Canal presencial",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/clases/CAR-01",
+              "sugerido": true
+            }
+          ]
+        },
+        {
+          "id": "CAR-02",
+          "estacion": "Hortúa",
+          "tipo": "estacion",
+          "tema": "Canal telefónico",
+          "que_aprendes": "Saludo, escucha, tiempos de espera, transferencias y cierre en la línea.",
+          "habilidad": "tecnica",
+          "ciclo": 2,
+          "protocolos": [],
+          "fuente": "Manual Distrital de Servicio a la Ciudadanía v3, canal telefónico · Diagnóstico y cronograma de Entrenamiento 2026",
+          "material": [
+            {
+              "tipo": "pdf",
+              "titulo": "Guía de la estación: Canal telefónico",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/CAR-02.pdf",
+              "sugerido": true
+            },
+            {
+              "tipo": "clase",
+              "titulo": "Clase grabada: Canal telefónico",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/clases/CAR-02",
+              "sugerido": true
+            }
+          ]
+        },
+        {
+          "id": "CAR-03",
+          "estacion": "Nariño",
+          "tipo": "estacion",
+          "tema": "Canal virtual y escrito",
+          "que_aprendes": "Chat, correo y respuestas por escrito con lenguaje claro.",
+          "habilidad": "tecnica",
+          "ciclo": 2,
+          "protocolos": [],
+          "fuente": "Manual Distrital de Servicio a la Ciudadanía v3, canal virtual",
+          "material": [
+            {
+              "tipo": "pdf",
+              "titulo": "Guía de la estación: Canal virtual y escrito",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/CAR-03.pdf",
+              "sugerido": true
+            },
+            {
+              "tipo": "clase",
+              "titulo": "Clase grabada: Canal virtual y escrito",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/clases/CAR-03",
+              "sugerido": true
+            }
+          ]
+        },
+        {
+          "id": "CAR-04",
+          "estacion": "Restrepo",
+          "tipo": "estacion",
+          "tema": "Ferias a tu Servicio (canal itinerante)",
+          "que_aprendes": "Atender en la calle, en el SuperCADE Móvil y en las Ferias por localidad.",
+          "habilidad": "tecnica",
+          "ciclo": 2,
+          "protocolos": [
+            "C2-01"
+          ],
+          "fuente": "Manual Distrital de Servicio a la Ciudadanía v3",
+          "material": [
+            {
+              "tipo": "pdf",
+              "titulo": "Manual v3 · protocolo 2.1 SuperCADE Móvil – Ferias a tu Servicio",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/CAR-04.pdf",
+              "sugerido": true
+            },
+            {
+              "tipo": "clase",
+              "titulo": "Clase grabada: Ferias a tu Servicio (canal itinerante)",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/clases/CAR-04",
+              "sugerido": true
+            }
+          ]
+        },
+        {
+          "id": "CAR-05",
+          "estacion": "Olaya",
+          "tipo": "estacion",
+          "tema": "Gestión de peticiones ciudadanas",
+          "que_aprendes": "Radicar, clasificar y responder a tiempo en Bogotá te escucha.",
+          "habilidad": "tecnica",
+          "ciclo": 2,
+          "protocolos": [],
+          "fuente": "Plan Anual de Entrenamiento 2026 (temática): Gestión de peticiones ciudadanas",
+          "material": [
+            {
+              "tipo": "pdf",
+              "titulo": "Guía de la estación: Gestión de peticiones ciudadanas",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/CAR-05.pdf",
+              "sugerido": true
+            },
+            {
+              "tipo": "clase",
+              "titulo": "Clase grabada: Gestión de peticiones ciudadanas",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/clases/CAR-05",
+              "sugerido": true
+            }
+          ]
+        },
+        {
+          "id": "CAR-06",
+          "estacion": "Quiroga",
+          "tipo": "estacion",
+          "tema": "Conociendo la oferta distrital",
+          "que_aprendes": "Rutas de servicio y Guía de Trámites: orientar sobre todo el Distrito, no solo tu entidad.",
+          "habilidad": "tecnica",
+          "ciclo": 2,
+          "protocolos": [],
+          "fuente": "Diagnóstico y cronograma de Entrenamiento 2026 (temas técnicos)",
+          "material": [
+            {
+              "tipo": "pdf",
+              "titulo": "Guía de la estación: Conociendo la oferta distrital",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/CAR-06.pdf",
+              "sugerido": true
+            },
+            {
+              "tipo": "clase",
+              "titulo": "Clase grabada: Conociendo la oferta distrital",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/clases/CAR-06",
+              "sugerido": true
+            }
+          ]
+        },
+        {
+          "id": "CAR-07",
+          "estacion": "Santa Lucía",
+          "tipo": "estacion",
+          "tema": "Caída de canales tecnológicos",
+          "que_aprendes": "Qué hacer cuando se cae el sistema, la línea o la plataforma, sin dejar a la persona sin respuesta.",
+          "habilidad": "tecnica",
+          "ciclo": 2,
+          "protocolos": [
+            "C3-2.2"
+          ],
+          "fuente": "Manual Distrital de Servicio a la Ciudadanía v3",
+          "material": [
+            {
+              "tipo": "pdf",
+              "titulo": "Manual v3 · protocolo 2.2 Caída de canales tecnológicos",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/CAR-07.pdf",
+              "sugerido": true
+            },
+            {
+              "tipo": "clase",
+              "titulo": "Clase grabada: Caída de canales tecnológicos",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/clases/CAR-07",
+              "sugerido": true
+            }
+          ]
+        },
+        {
+          "id": "CAR-P",
+          "estacion": "Portal de Usme",
+          "tipo": "portal",
+          "tema": "Expertos del Servicio: protocolos",
+          "que_aprendes": "Sesión presencial con referentes de cada canal (formato «Expertos del Servicio» del Plan Anual).",
+          "habilidad": "tecnica",
+          "modalidad": "presencial",
+          "ciclo": 2,
+          "protocolos": [],
+          "fuente": "Plan Anual 2026: modalidades presencial y virtual sincrónica",
+          "material": [
+            {
+              "tipo": "clase",
+              "titulo": "Grabación de la sesión: Expertos del Servicio: protocolos",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/portales/CAR-P",
+              "sugerido": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AME",
+      "troncal": "Américas",
+      "enfoque": "Inclusión y atención diferencial",
+      "color": "#E4032F",
+      "ciclo": 2,
+      "descripcion": "Una estación por población, con el protocolo del Manual v3, capítulo 3, numeral 1.",
+      "estaciones": [
+        {
+          "id": "AME-01",
+          "estacion": "San Facón",
+          "tipo": "estacion",
+          "tema": "Gestantes, lactantes y primera infancia",
+          "que_aprendes": "Gestantes, lactantes, posparto y personas con niños de brazos o hasta 5 años.",
+          "habilidad": "socioemocional",
+          "ciclo": 2,
+          "protocolos": [
+            "C3-1.1"
+          ],
+          "fuente": "Manual Distrital de Servicio a la Ciudadanía v3",
+          "material": [
+            {
+              "tipo": "pdf",
+              "titulo": "Manual v3 · protocolo 1.1 Personas gestantes, lactantes o con niñas/niños de primera infancia",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/AME-01.pdf",
+              "sugerido": true
+            },
+            {
+              "tipo": "clase",
+              "titulo": "Clase grabada: Gestantes, lactantes y primera infancia",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/clases/AME-01",
+              "sugerido": true
+            }
+          ]
+        },
+        {
+          "id": "AME-02",
+          "estacion": "Ricaurte",
+          "tipo": "estacion",
+          "tema": "Niñas, niños y adolescentes",
+          "que_aprendes": "Niñas y niños (hasta 12 años) y adolescentes (hasta 18).",
+          "habilidad": "socioemocional",
+          "ciclo": 2,
+          "protocolos": [
+            "C3-1.2"
+          ],
+          "fuente": "Manual Distrital de Servicio a la Ciudadanía v3",
+          "material": [
+            {
+              "tipo": "pdf",
+              "titulo": "Manual v3 · protocolo 1.2 Niñas, niños y adolescentes",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/AME-02.pdf",
+              "sugerido": true
+            },
+            {
+              "tipo": "clase",
+              "titulo": "Clase grabada: Niñas, niños y adolescentes",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/clases/AME-02",
+              "sugerido": true
+            }
+          ]
+        },
+        {
+          "id": "AME-03",
+          "estacion": "Zona Industrial",
+          "tipo": "estacion",
+          "tema": "Personas habitantes de calle",
+          "que_aprendes": "Habitantes de calle.",
+          "habilidad": "estrategica",
+          "ciclo": 2,
+          "protocolos": [
+            "C3-1.3"
+          ],
+          "fuente": "Manual Distrital de Servicio a la Ciudadanía v3",
+          "material": [
+            {
+              "tipo": "pdf",
+              "titulo": "Manual v3 · protocolo 1.3 Persona habitante de calle",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/AME-03.pdf",
+              "sugerido": true
+            },
+            {
+              "tipo": "clase",
+              "titulo": "Clase grabada: Personas habitantes de calle",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/clases/AME-03",
+              "sugerido": true
+            }
+          ]
+        },
+        {
+          "id": "AME-04",
+          "estacion": "Puente Aranda",
+          "tipo": "estacion",
+          "tema": "Fuerza Pública y veteranos",
+          "que_aprendes": "Personal uniformado, activo o retirado, de Fuerzas Militares y Policía Nacional.",
+          "habilidad": "tecnica",
+          "ciclo": 2,
+          "protocolos": [
+            "C3-1.4",
+            "C3-1.5"
+          ],
+          "fuente": "Manual Distrital de Servicio a la Ciudadanía v3",
+          "material": [
+            {
+              "tipo": "pdf",
+              "titulo": "Manual v3 · protocolo 1.4 Fuerza Pública",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/AME-04.pdf",
+              "sugerido": true
+            },
+            {
+              "tipo": "clase",
+              "titulo": "Clase grabada: Fuerza Pública y veteranos",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/clases/AME-04",
+              "sugerido": true
+            }
+          ]
+        },
+        {
+          "id": "AME-05",
+          "estacion": "CDS - Carrera 32",
+          "tipo": "estacion",
+          "tema": "Personas protegidas y sus escoltas",
+          "que_aprendes": "Personas protegidas y sus escoltas.",
+          "habilidad": "estrategica",
+          "ciclo": 2,
+          "protocolos": [
+            "C3-1.6"
+          ],
+          "fuente": "Manual Distrital de Servicio a la Ciudadanía v3",
+          "material": [
+            {
+              "tipo": "pdf",
+              "titulo": "Manual v3 · protocolo 1.6 Personas con protección personal (escoltas)",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/AME-05.pdf",
+              "sugerido": true
+            },
+            {
+              "tipo": "clase",
+              "titulo": "Clase grabada: Personas protegidas y sus escoltas",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/clases/AME-05",
+              "sugerido": true
+            }
+          ]
+        },
+        {
+          "id": "AME-06",
+          "estacion": "Pradera",
+          "tipo": "estacion",
+          "tema": "Animales de asistencia y de apoyo emocional",
+          "que_aprendes": "Personas con animal de asistencia o de apoyo emocional certificado.",
+          "habilidad": "tecnica",
+          "ciclo": 2,
+          "protocolos": [
+            "C3-1.7"
+          ],
+          "fuente": "Manual Distrital de Servicio a la Ciudadanía v3",
+          "material": [
+            {
+              "tipo": "pdf",
+              "titulo": "Manual v3 · protocolo 1.7 Personas con animales de compañía de apoyo o asistencia",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/AME-06.pdf",
+              "sugerido": true
+            },
+            {
+              "tipo": "clase",
+              "titulo": "Clase grabada: Animales de asistencia y de apoyo emocional",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/clases/AME-06",
+              "sugerido": true
+            }
+          ]
+        },
+        {
+          "id": "AME-07",
+          "estacion": "Distrito Grafiti",
+          "tipo": "estacion",
+          "tema": "Población migrante, refugiada y retornada",
+          "que_aprendes": "Personas migrantes, refugiadas y retornadas.",
+          "habilidad": "socioemocional",
+          "ciclo": 2,
+          "protocolos": [
+            "C3-1.8"
+          ],
+          "fuente": "Manual Distrital de Servicio a la Ciudadanía v3",
+          "material": [
+            {
+              "tipo": "pdf",
+              "titulo": "Manual v3 · protocolo 1.8 Población migrante, refugiada y retornada",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/AME-07.pdf",
+              "sugerido": true
+            },
+            {
+              "tipo": "clase",
+              "titulo": "Clase grabada: Población migrante, refugiada y retornada",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/clases/AME-07",
+              "sugerido": true
+            }
+          ]
+        },
+        {
+          "id": "AME-08",
+          "estacion": "Marsella",
+          "tipo": "estacion",
+          "tema": "Personas mayores",
+          "que_aprendes": "Personas mayores de 60 años.",
+          "habilidad": "socioemocional",
+          "ciclo": 2,
+          "protocolos": [
+            "C3-1.9"
+          ],
+          "fuente": "Manual Distrital de Servicio a la Ciudadanía v3",
+          "material": [
+            {
+              "tipo": "pdf",
+              "titulo": "Manual v3 · protocolo 1.9 Personas mayores",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/AME-08.pdf",
+              "sugerido": true
+            },
+            {
+              "tipo": "clase",
+              "titulo": "Clase grabada: Personas mayores",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/clases/AME-08",
+              "sugerido": true
+            }
+          ]
+        },
+        {
+          "id": "AME-09",
+          "estacion": "Mundo Aventura",
+          "tipo": "estacion",
+          "tema": "Personas con discapacidad",
+          "que_aprendes": "Personas con discapacidad visual, auditiva, sordoceguera, física, intelectual, psicosocial y múltiple.",
+          "habilidad": "tecnica",
+          "ciclo": 2,
+          "protocolos": [
+            "C3-1.10"
+          ],
+          "fuente": "Manual Distrital de Servicio a la Ciudadanía v3",
+          "material": [
+            {
+              "tipo": "pdf",
+              "titulo": "Manual v3 · protocolo 1.10 Personas con discapacidad",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/AME-09.pdf",
+              "sugerido": true
+            },
+            {
+              "tipo": "clase",
+              "titulo": "Clase grabada: Personas con discapacidad",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/clases/AME-09",
+              "sugerido": true
+            }
+          ]
+        },
+        {
+          "id": "AME-10",
+          "estacion": "Mandalay",
+          "tipo": "estacion",
+          "tema": "Comunidades étnicas",
+          "que_aprendes": "Pueblos indígenas, comunidades negras, afrocolombianas, raizales, palenqueras y pueblo Rrom.",
+          "habilidad": "socioemocional",
+          "ciclo": 2,
+          "protocolos": [
+            "C3-1.11a",
+            "C3-1.11b"
+          ],
+          "fuente": "Manual Distrital de Servicio a la Ciudadanía v3",
+          "material": [
+            {
+              "tipo": "pdf",
+              "titulo": "Manual v3 · protocolo 1.11 Comunidad étnica (caso 1)",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/AME-10.pdf",
+              "sugerido": true
+            },
+            {
+              "tipo": "clase",
+              "titulo": "Clase grabada: Comunidades étnicas",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/clases/AME-10",
+              "sugerido": true
+            }
+          ]
+        },
+        {
+          "id": "AME-11",
+          "estacion": "Banderas",
+          "tipo": "estacion",
+          "tema": "Víctimas del conflicto armado",
+          "que_aprendes": "Personas víctimas del conflicto armado interno.",
+          "habilidad": "tecnica",
+          "ciclo": 2,
+          "protocolos": [
+            "C3-1.12"
+          ],
+          "fuente": "Manual Distrital de Servicio a la Ciudadanía v3",
+          "material": [
+            {
+              "tipo": "pdf",
+              "titulo": "Manual v3 · protocolo 1.12 Víctimas del conflicto armado",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/AME-11.pdf",
+              "sugerido": true
+            },
+            {
+              "tipo": "clase",
+              "titulo": "Clase grabada: Víctimas del conflicto armado",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/clases/AME-11",
+              "sugerido": true
+            }
+          ]
+        },
+        {
+          "id": "AME-12",
+          "estacion": "Transversal 86",
+          "tipo": "estacion",
+          "tema": "Personas campesinas",
+          "que_aprendes": "Campesinas y campesinos.",
+          "habilidad": "tecnica",
+          "ciclo": 2,
+          "protocolos": [
+            "C3-1.13"
+          ],
+          "fuente": "Manual Distrital de Servicio a la Ciudadanía v3",
+          "material": [
+            {
+              "tipo": "pdf",
+              "titulo": "Manual v3 · protocolo 1.13 Personas campesinas",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/AME-12.pdf",
+              "sugerido": true
+            },
+            {
+              "tipo": "clase",
+              "titulo": "Clase grabada: Personas campesinas",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/clases/AME-12",
+              "sugerido": true
+            }
+          ]
+        },
+        {
+          "id": "AME-13",
+          "estacion": "Biblioteca Tintal",
+          "tipo": "estacion",
+          "tema": "Sectores sociales LGBTI",
+          "que_aprendes": "Personas lesbianas, gay, bisexuales, trans, de identidades de género diversas e intersexuales.",
+          "habilidad": "socioemocional",
+          "ciclo": 2,
+          "protocolos": [
+            "C3-1.14"
+          ],
+          "fuente": "Manual Distrital de Servicio a la Ciudadanía v3",
+          "material": [
+            {
+              "tipo": "pdf",
+              "titulo": "Manual v3 · protocolo 1.14 Sectores sociales LGBTI",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/AME-13.pdf",
+              "sugerido": true
+            },
+            {
+              "tipo": "clase",
+              "titulo": "Clase grabada: Sectores sociales LGBTI",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/clases/AME-13",
+              "sugerido": true
+            }
+          ]
+        },
+        {
+          "id": "AME-14",
+          "estacion": "Patio Bonito",
+          "tipo": "estacion",
+          "tema": "Mujeres y enfoque de género",
+          "que_aprendes": "Mujeres, con enfoque de género.",
+          "habilidad": "socioemocional",
+          "ciclo": 2,
+          "protocolos": [
+            "C3-1.15"
+          ],
+          "fuente": "Manual Distrital de Servicio a la Ciudadanía v3",
+          "material": [
+            {
+              "tipo": "pdf",
+              "titulo": "Manual v3 · protocolo 1.15 Enfoque de género",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/AME-14.pdf",
+              "sugerido": true
+            },
+            {
+              "tipo": "clase",
+              "titulo": "Clase grabada: Mujeres y enfoque de género",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/clases/AME-14",
+              "sugerido": true
+            }
+          ]
+        },
+        {
+          "id": "AME-P",
+          "estacion": "Portal de las Américas",
+          "tipo": "portal",
+          "tema": "Encuentro presencial de enfoque diferencial",
+          "que_aprendes": "Sesión presencial con voceros de las poblaciones y de las entidades que las atienden.",
+          "habilidad": null,
+          "modalidad": "presencial",
+          "ciclo": 2,
+          "protocolos": [],
+          "fuente": "Plan Anual 2026: modalidades presencial y virtual sincrónica",
+          "material": [
+            {
+              "tipo": "clase",
+              "titulo": "Grabación de la sesión: Encuentro presencial de enfoque diferencial",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/portales/AME-P",
+              "sugerido": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SUB",
+      "troncal": "Suba",
+      "enfoque": "Lo socioemocional: el SER en el servicio",
+      "color": "#FAB62D",
+      "ciclo": 2,
+      "descripcion": "Cuidar a quien cuida: emociones, conflicto y crisis, de la ciudadanía y del propio servidor.",
+      "estaciones": [
+        {
+          "id": "SUB-01",
+          "estacion": "Suba - Calle 100",
+          "tipo": "estacion",
+          "tema": "Exploración del SER en el servicio",
+          "que_aprendes": "Autoconocimiento: cómo llegas tú a cada atención.",
+          "habilidad": "socioemocional",
+          "ciclo": 2,
+          "protocolos": [],
+          "fuente": "Plan Anual de Entrenamiento 2026 (temática): Exploración del SER",
+          "material": [
+            {
+              "tipo": "pdf",
+              "titulo": "Guía de la estación: Exploración del SER en el servicio",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/SUB-01.pdf",
+              "sugerido": true
+            },
+            {
+              "tipo": "clase",
+              "titulo": "Clase grabada: Exploración del SER en el servicio",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/clases/SUB-01",
+              "sugerido": true
+            }
+          ]
+        },
+        {
+          "id": "SUB-02",
+          "estacion": "Puentelargo",
+          "tipo": "estacion",
+          "tema": "Inteligencia emocional y social",
+          "que_aprendes": "Reconocer la emoción propia y la del otro antes de responder.",
+          "habilidad": "socioemocional",
+          "ciclo": 2,
+          "protocolos": [],
+          "fuente": "Diagnóstico 2024 (módulos que deben continuar): Inteligencia emocional y social",
+          "material": [
+            {
+              "tipo": "pdf",
+              "titulo": "Guía de la estación: Inteligencia emocional y social",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/SUB-02.pdf",
+              "sugerido": true
+            },
+            {
+              "tipo": "clase",
+              "titulo": "Clase grabada: Inteligencia emocional y social",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/clases/SUB-02",
+              "sugerido": true
+            }
+          ]
+        },
+        {
+          "id": "SUB-03",
+          "estacion": "Humedal Córdoba",
+          "tipo": "estacion",
+          "tema": "Comunicación asertiva y escucha activa",
+          "que_aprendes": "Decir que no sin cerrar la puerta y escuchar para entender, no para contestar.",
+          "habilidad": "socioemocional",
+          "ciclo": 2,
+          "protocolos": [],
+          "fuente": "Diagnóstico 2024: lo que piden 46 entidades (63,49 %)",
+          "material": [
+            {
+              "tipo": "pdf",
+              "titulo": "Guía de la estación: Comunicación asertiva y escucha activa",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/SUB-03.pdf",
+              "sugerido": true
+            },
+            {
+              "tipo": "clase",
+              "titulo": "Clase grabada: Comunicación asertiva y escucha activa",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/clases/SUB-03",
+              "sugerido": true
+            }
+          ]
+        },
+        {
+          "id": "SUB-04",
+          "estacion": "Niza - Calle 127",
+          "tipo": "estacion",
+          "tema": "Personas alteradas",
+          "que_aprendes": "Situación específica: persona agresiva, frustrada o desconfiada.",
+          "habilidad": "socioemocional",
+          "ciclo": 2,
+          "protocolos": [
+            "C3-2.7"
+          ],
+          "fuente": "Manual Distrital de Servicio a la Ciudadanía v3",
+          "material": [
+            {
+              "tipo": "pdf",
+              "titulo": "Manual v3 · protocolo 2.7 Personas alteradas",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/SUB-04.pdf",
+              "sugerido": true
+            },
+            {
+              "tipo": "clase",
+              "titulo": "Clase grabada: Personas alteradas",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/clases/SUB-04",
+              "sugerido": true
+            }
+          ]
+        },
+        {
+          "id": "SUB-05",
+          "estacion": "Gratamira",
+          "tipo": "estacion",
+          "tema": "Crisis emocional de la ciudadanía",
+          "que_aprendes": "Situación específica: persona en crisis emocional.",
+          "habilidad": "socioemocional",
+          "ciclo": 2,
+          "protocolos": [
+            "C3-2.5"
+          ],
+          "fuente": "Manual Distrital de Servicio a la Ciudadanía v3",
+          "material": [
+            {
+              "tipo": "pdf",
+              "titulo": "Manual v3 · protocolo 2.5 Crisis emocional de la ciudadanía",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/SUB-05.pdf",
+              "sugerido": true
+            },
+            {
+              "tipo": "clase",
+              "titulo": "Clase grabada: Crisis emocional de la ciudadanía",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/clases/SUB-05",
+              "sugerido": true
+            }
+          ]
+        },
+        {
+          "id": "SUB-06",
+          "estacion": "21 Ángeles",
+          "tipo": "estacion",
+          "tema": "Conflicto y mediación",
+          "que_aprendes": "Bajar la tensión entre personas en la fila o en el punto.",
+          "habilidad": "socioemocional",
+          "ciclo": 2,
+          "protocolos": [],
+          "fuente": "Diagnóstico 2024: lo que piden 46 entidades (39,68 %)",
+          "material": [
+            {
+              "tipo": "pdf",
+              "titulo": "Guía de la estación: Conflicto y mediación",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/SUB-06.pdf",
+              "sugerido": true
+            },
+            {
+              "tipo": "clase",
+              "titulo": "Clase grabada: Conflicto y mediación",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/clases/SUB-06",
+              "sugerido": true
+            }
+          ]
+        },
+        {
+          "id": "SUB-07",
+          "estacion": "La Campiña",
+          "tipo": "estacion",
+          "tema": "Cuidado al cuidador: sobrecarga emocional",
+          "que_aprendes": "Situación específica: el propio servidor está desbordado.",
+          "habilidad": "socioemocional",
+          "ciclo": 2,
+          "protocolos": [
+            "C3-2.6"
+          ],
+          "fuente": "Manual Distrital de Servicio a la Ciudadanía v3",
+          "material": [
+            {
+              "tipo": "pdf",
+              "titulo": "Manual v3 · protocolo 2.6 Sobrecarga emocional del servidor(a)",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/SUB-07.pdf",
+              "sugerido": true
+            },
+            {
+              "tipo": "clase",
+              "titulo": "Clase grabada: Cuidado al cuidador: sobrecarga emocional",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/clases/SUB-07",
+              "sugerido": true
+            }
+          ]
+        },
+        {
+          "id": "SUB-P",
+          "estacion": "Portal de Suba",
+          "tipo": "portal",
+          "tema": "Laboratorio Emocional (presencial)",
+          "que_aprendes": "Sesión presencial y experiencial de «cuidado al cuidador».",
+          "habilidad": "socioemocional",
+          "modalidad": "presencial",
+          "ciclo": 2,
+          "protocolos": [],
+          "fuente": "Plan Anual 2026: modalidades presencial y virtual sincrónica",
+          "material": [
+            {
+              "tipo": "clase",
+              "titulo": "Grabación de la sesión: Laboratorio Emocional (presencial)",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/portales/SUB-P",
+              "sugerido": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C80",
+      "troncal": "Calle 80",
+      "enfoque": "Lo estratégico: situaciones complejas",
+      "color": "#7A3E9D",
+      "ciclo": 3,
+      "descripcion": "Lo que no pasa todos los días pero hay que saber hacer: emergencias, violencias y tendencias.",
+      "estaciones": [
+        {
+          "id": "C80-01",
+          "estacion": "Polo",
+          "tipo": "estacion",
+          "tema": "Tendencias de servicio a la ciudadanía",
+          "que_aprendes": "Experiencias inspiradoras de otras entidades y cómo llevarlas a tu punto.",
+          "habilidad": "estrategica",
+          "ciclo": 3,
+          "protocolos": [],
+          "fuente": "Plan Anual de Entrenamiento 2026 (temática): Tendencias de servicio",
+          "material": [
+            {
+              "tipo": "pdf",
+              "titulo": "Guía de la estación: Tendencias de servicio a la ciudadanía",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/C80-01.pdf",
+              "sugerido": true
+            },
+            {
+              "tipo": "clase",
+              "titulo": "Clase grabada: Tendencias de servicio a la ciudadanía",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/clases/C80-01",
+              "sugerido": true
+            }
+          ]
+        },
+        {
+          "id": "C80-02",
+          "estacion": "Escuela Militar",
+          "tipo": "estacion",
+          "tema": "Violencia contra la mujer y NNAJ",
+          "que_aprendes": "Situación específica: sospecha de violencia de género o contra niñas, niños, adolescentes y jóvenes.",
+          "habilidad": "estrategica",
+          "ciclo": 3,
+          "protocolos": [
+            "C3-2.1"
+          ],
+          "fuente": "Manual Distrital de Servicio a la Ciudadanía v3",
+          "material": [
+            {
+              "tipo": "pdf",
+              "titulo": "Manual v3 · protocolo 2.1 Violencia contra la mujer y NNAJ",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/C80-02.pdf",
+              "sugerido": true
+            },
+            {
+              "tipo": "clase",
+              "titulo": "Clase grabada: Violencia contra la mujer y NNAJ",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/clases/C80-02",
+              "sugerido": true
+            }
+          ]
+        },
+        {
+          "id": "C80-03",
+          "estacion": "Carrera 53",
+          "tipo": "estacion",
+          "tema": "Emergencias internas",
+          "que_aprendes": "Situación específica: emergencia interna.",
+          "habilidad": "estrategica",
+          "ciclo": 3,
+          "protocolos": [
+            "C3-2.3"
+          ],
+          "fuente": "Manual Distrital de Servicio a la Ciudadanía v3",
+          "material": [
+            {
+              "tipo": "pdf",
+              "titulo": "Manual v3 · protocolo 2.3 Emergencias internas (apagón, evacuación, alerta de seguridad)",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/C80-03.pdf",
+              "sugerido": true
+            },
+            {
+              "tipo": "clase",
+              "titulo": "Clase grabada: Emergencias internas",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/clases/C80-03",
+              "sugerido": true
+            }
+          ]
+        },
+        {
+          "id": "C80-04",
+          "estacion": "Ferias",
+          "tipo": "estacion",
+          "tema": "Enfermedades de aparición súbita",
+          "que_aprendes": "Situación específica: emergencia médica repentina.",
+          "habilidad": "estrategica",
+          "ciclo": 3,
+          "protocolos": [
+            "C3-2.9"
+          ],
+          "fuente": "Manual Distrital de Servicio a la Ciudadanía v3",
+          "material": [
+            {
+              "tipo": "pdf",
+              "titulo": "Manual v3 · protocolo 2.9 Enfermedades de aparición súbita",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/C80-04.pdf",
+              "sugerido": true
+            },
+            {
+              "tipo": "clase",
+              "titulo": "Clase grabada: Enfermedades de aparición súbita",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/clases/C80-04",
+              "sugerido": true
+            }
+          ]
+        },
+        {
+          "id": "C80-05",
+          "estacion": "Minuto de Dios",
+          "tipo": "estacion",
+          "tema": "Personas en estado de embriaguez",
+          "que_aprendes": "Situación específica: persona bajo efectos del alcohol.",
+          "habilidad": "estrategica",
+          "ciclo": 3,
+          "protocolos": [
+            "C3-2.10"
+          ],
+          "fuente": "Manual Distrital de Servicio a la Ciudadanía v3",
+          "material": [
+            {
+              "tipo": "pdf",
+              "titulo": "Manual v3 · protocolo 2.10 Personas en estado de embriaguez",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/C80-05.pdf",
+              "sugerido": true
+            },
+            {
+              "tipo": "clase",
+              "titulo": "Clase grabada: Personas en estado de embriaguez",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/clases/C80-05",
+              "sugerido": true
+            }
+          ]
+        },
+        {
+          "id": "C80-06",
+          "estacion": "Granja - Carrera 77",
+          "tipo": "estacion",
+          "tema": "Fallecimiento en el punto de atención",
+          "que_aprendes": "Situación específica: muerte de una persona en el punto.",
+          "habilidad": "estrategica",
+          "ciclo": 3,
+          "protocolos": [
+            "C3-2.8"
+          ],
+          "fuente": "Manual Distrital de Servicio a la Ciudadanía v3",
+          "material": [
+            {
+              "tipo": "pdf",
+              "titulo": "Manual v3 · protocolo 2.8 Fallecimiento en punto de atención",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/C80-06.pdf",
+              "sugerido": true
+            },
+            {
+              "tipo": "clase",
+              "titulo": "Clase grabada: Fallecimiento en el punto de atención",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/clases/C80-06",
+              "sugerido": true
+            }
+          ]
+        },
+        {
+          "id": "C80-07",
+          "estacion": "Quirigua",
+          "tipo": "estacion",
+          "tema": "Manejo de masas y congestión",
+          "que_aprendes": "Qué hacer cuando la fila desborda el punto: turnos, información y calma.",
+          "habilidad": "estrategica",
+          "ciclo": 3,
+          "protocolos": [],
+          "fuente": "Diagnóstico y cronograma de Entrenamiento 2026 (manejo de masas)",
+          "material": [
+            {
+              "tipo": "pdf",
+              "titulo": "Guía de la estación: Manejo de masas y congestión",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/C80-07.pdf",
+              "sugerido": true
+            },
+            {
+              "tipo": "clase",
+              "titulo": "Clase grabada: Manejo de masas y congestión",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/clases/C80-07",
+              "sugerido": true
+            }
+          ]
+        },
+        {
+          "id": "C80-P",
+          "estacion": "Portal de la 80",
+          "tipo": "portal",
+          "tema": "Expertos del Servicio: casos complejos",
+          "que_aprendes": "Sesión en vivo para transferir lo aprendido a escenarios complejos (ciclo 3, «Potenciar el servicio»).",
+          "habilidad": "estrategica",
+          "modalidad": "en_vivo",
+          "ciclo": 3,
+          "protocolos": [],
+          "fuente": "Plan Anual 2026: modalidades presencial y virtual sincrónica",
+          "material": [
+            {
+              "tipo": "clase",
+              "titulo": "Grabación de la sesión: Expertos del Servicio: casos complejos",
+              "url": "https://sharepoint.ejemplo/sites/cuidadores/malla/portales/C80-P",
+              "sugerido": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

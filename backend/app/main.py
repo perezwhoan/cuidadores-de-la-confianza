@@ -309,3 +309,5 @@ def fichas(entidad: str | None = None, formato: str = "json", c: Cuidador = Depe
 
 from .rutas_ia import router as router_ia  # noqa: E402  (frente IA)
 app.include_router(router_ia)
+from .rutas_malla import router as router_malla  # noqa: E402  (Malla: el mapa de estudios)
+app.include_router(router_malla)
