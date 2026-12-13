@@ -67,7 +67,11 @@ def salud():
     prov = ia.proveedor()
     con_clave = bool(os.getenv("ANTHROPIC_API_KEY") or os.getenv("ANTHROPIC_AUTH_TOKEN")) and not getattr(prov, "sin_credenciales", False)
     real = "claude" if prov.nombre == "claude" and con_clave else "ejemplo"
+    from . import croma
     return {"ok": True, "proveedor_ia": real, "modelo": config.CLAUDE_MODEL if real == "claude" else None,
+            # Croma: solo si hay token (nunca el valor) y si se usa de verdad (hace falta también la clave de Claude).
+            "croma": {"configurado": croma.configurado(), "activo": real == "claude" and croma.configurado(),
+                      "servidor": config.CROMA_MCP_URL},
             "aviso": "Prototipo · GovTech Hackathon 2026 · no es un sitio oficial"}
 
 

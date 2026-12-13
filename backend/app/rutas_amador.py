@@ -8,6 +8,9 @@ oficial del Manual de Servicio a la Ciudadanía v3 (`data/casos_protocolos.json`
   IA falla, responde el motor local con la tarjeta del protocolo más cercano. La respuesta dice quién respondió.
 - Riesgo: si la persona servidora muestra estrés o ansiedad, ofrece Respira; si hay una emergencia, la línea 123.
   Esta detección corre SIEMPRE con reglas locales, haya o no IA: es la red de seguridad.
+- Normas: si el mensaje menciona una ley, un decreto o una sentencia, Amador no la afirma de memoria. Con el token
+  de Croma, la llamada a Claude lleva el servidor MCP de Croma y verifica la norma en la fuente oficial; sin token,
+  la app muestra la tarjeta «Verificar con Croma» (ver `croma.py`).
 - Privacidad: la conversación NO se guarda. El navegador manda el historial en cada turno y el servidor solo
   suma, sin persona y sin texto, cuántas veces se consultó cada protocolo por entidad y por mes. La entidad lo
   ve solo si el grupo llega a un mínimo (como Respira).
@@ -22,7 +25,7 @@ from pydantic import BaseModel, Field
 from sqlalchemy import Boolean, Integer, String, UniqueConstraint, select
 from sqlalchemy.orm import Mapped, Session, mapped_column
 
-from . import ia, practica
+from . import croma, ia, practica
 from .contenidos import casos, casos_por_id
 from .db import Base, get_db
 from .modelos import Cuidador, Entidad
@@ -39,6 +42,7 @@ SUGERIDAS = [
     "Llegó una persona mayor sin documento",
     "Una señora se puso a llorar y no puedo calmarla",
     "Estoy muy estresado y no aguanto más",
+    "El ciudadano dice que por la Ley 1755 le tengo que responder ya",
 ]
 AVISO = ("Amador orienta con el Manual de Servicio a la Ciudadanía v3; no reemplaza a tu líder de punto ni a un "
          "profesional. La conversación no se guarda.")
@@ -223,7 +227,9 @@ def _ficha(c: dict) -> str:
             + "\nErrores a evitar:\n" + "\n".join(f"- {x}" for x in c["errores_a_evitar"]))
 
 
-def respuesta_claude(prov, caso: dict, mensajes: list[dict]) -> dict | None:
+def respuesta_claude(prov, caso: dict, mensajes: list[dict], normas: list[dict] | None = None) -> dict | None:
+    """Con `normas` y token de Croma, la misma llamada lleva el servidor MCP de Croma y la respuesta trae «croma»
+    (el bloque ya validado). Si esa llamada falla, se repite sin Croma y la norma queda por verificar."""
     cands = candidatos(caso, mensajes)
     charla = "\n".join(f"{'SERVIDOR' if m['quien'] == 'yo' else 'AMADOR'}: {m['texto']}" for m in mensajes)
     prompt = (
@@ -235,14 +241,26 @@ def respuesta_claude(prov, caso: dict, mensajes: list[dict]) -> dict | None:
         "normas, trámites, teléfonos, entidades ni cifras. La única línea que puedes nombrar es la 123 (emergencias).\n"
         "- «riesgo»: «emergencia» si hay riesgo para la vida o la integridad de alguien; «servidor» si quien te "
         "escribe muestra estrés, ansiedad o que está desbordado; si no, «ninguno».\n"
-        "- No pidas ni repitas nombres, documentos ni datos de la persona ciudadana.\n\n"
+        "- No pidas ni repitas nombres, documentos ni datos de la persona ciudadana.\n"
+        "- Si alguien menciona una ley, un decreto o una sentencia, no digas qué dice de memoria: sin verificarla en la "
+        "fuente oficial, solo recomienda verificarla antes de afirmar nada.\n\n"
         "PROTOCOLOS CANDIDATOS (Manual de Servicio a la Ciudadanía v3):\n\n"
         + "\n\n".join(_ficha(c) for c in cands)
         + f"\n\nCONVERSACIÓN:\n{charla}"
     )
-    r = prov._json(prompt, ESQUEMA_AMADOR, 1500)
+    bloque = None
+    r = None
+    if normas and croma.configurado():
+        datos, respondio = croma.llamar(prov, prompt + croma.instrucciones(normas), croma.esquema_con_croma(ESQUEMA_AMADOR), 4000)
+        if datos and datos.get("respuesta") and datos.get("pasos"):
+            r = datos
+            bloque = croma.bloque_verificado(normas, datos.pop("croma", None), respondio)
+    if r is None:
+        r = prov._json(prompt, ESQUEMA_AMADOR, 1500)
     if not r or not r.get("respuesta") or not r.get("pasos"):
         return None
+    if normas:
+        r["croma"] = bloque or croma.sin_verificar(normas, "sin_respuesta" if croma.configurado() else "sin_token")
     ids = {c["id"] for c in cands}
     if r.get("caso_id") not in ids:
         r["caso_id"] = caso["id"]          # nunca un protocolo inventado
@@ -261,11 +279,16 @@ def responder(mensajes: list[dict], caso_anterior: str | None) -> dict:
     caso = elegir_caso(mensajes, caso_anterior)
     ultimo = next((m["texto"] for m in reversed(mensajes) if m["quien"] == "yo"), "")
     riesgo = riesgo_local(ultimo)
+    normas = croma.detectar(ultimo)
+    if normas and not caso_por_pistas(ultimo) and not caso_anterior:
+        # Solo la mención de una norma (p. ej. «por la Ley 1755 me tiene que responder ya»): el protocolo que aplica
+        # mientras se verifica es el de la persona que presiona o está molesta. [Supuesto: validar con la Secretaría.]
+        caso = casos_por_id().get("C3-2.7", caso)
     seguimiento = sum(1 for m in mensajes if m["quien"] == "yo") > 1 and caso["id"] == caso_anterior
     prov = ia.proveedor()
     r, origen = None, "ejemplo"
     if isinstance(prov, ia.ClaudeProveedor) and not prov.sin_credenciales:
-        r = respuesta_claude(prov, caso, mensajes)
+        r = respuesta_claude(prov, caso, mensajes, normas)
         if r:
             origen = "claude"
             caso = casos_por_id()[r.pop("caso_id")]
@@ -274,6 +297,12 @@ def responder(mensajes: list[dict], caso_anterior: str | None) -> dict:
             r.pop("riesgo", None)
     if r is None:
         r = respuesta_local(caso, riesgo, seguimiento)
+        if normas:
+            nombres = " y ".join(n["nombre"] for n in normas[:2])
+            r["respuesta"] = (f"Mencionó {nombres}. No le afirmes qué dice sin verificarla en la fuente oficial: "
+                              "dile que la vas a verificar y sigue con la atención. " + r["respuesta"])
+            r["croma"] = croma.sin_verificar(normas, "sin_token" if not croma.configurado() else "sin_respuesta")
+    bloque_croma = r.pop("croma", None)
     if riesgo == "emergencia" and "123" not in r["remitir"]:
         r["remitir"] = _REMITIR["emergencia"] + " " + r["remitir"]
     return {
@@ -285,6 +314,7 @@ def responder(mensajes: list[dict], caso_anterior: str | None) -> dict:
         "emergencia_123": riesgo == "emergencia",
         "proveedor": origen,
         "quien_respondio": "Claude (IA) con el Manual v3" if origen == "claude" else "Motor local con el Manual v3 (sin IA)",
+        "croma": bloque_croma,
     }
 
 
@@ -301,6 +331,7 @@ def amador_inicio(c: Cuidador = Depends(_usuario)):
     prov = ia.proveedor()
     con_ia = isinstance(prov, ia.ClaudeProveedor) and not prov.sin_credenciales
     return {"saludo": SALUDO, "sugeridas": SUGERIDAS, "aviso": AVISO, "proveedor": "claude" if con_ia else "ejemplo",
+            "croma": con_ia and croma.configurado(),
             "privacidad": "No se guarda lo que escribes. Solo se cuenta, sin tu nombre, qué protocolo se consultó, "
                           "por entidad y por mes."}
 
@@ -323,6 +354,9 @@ def amador_chat(body: PedirAmador, c: Cuidador = Depends(_usuario), db: Session 
     res = responder(mensajes, body.caso_anterior)
     if res["protocolo"]["caso_id"] != body.caso_anterior and c.entidad_id:
         _sumar_tema(db, c.entidad_id, res["protocolo"]["caso_id"])   # tema agregado: sin persona y sin texto
+    if res.get("croma") and c.entidad_id:
+        for n in res["croma"]["normas"]:
+            _sumar_tema(db, c.entidad_id, "N:" + n["clave"])          # qué norma se mencionó, agregado; sin texto
     practica.registrar_uso(db, c.id, "amador")                       # uso activo (CC-04), como la ayuda en caliente
     db.commit()
     return res
@@ -342,7 +376,11 @@ def amador_temas(entidad: str | None = None, c: Cuidador = Depends(_usuario), db
     for (f,) in db.execute(q):
         cuenta[f.caso_id] = cuenta.get(f.caso_id, 0) + f.veces
     por_id = casos_por_id()
-    temas = sorted(({"caso_id": k, "protocolo": nombre_protocolo(por_id[k]) if k in por_id else k,
+    def _nombre(k: str) -> str:
+        if k.startswith("N:"):
+            return "Norma mencionada · " + croma.nombre_de_clave(k[2:])
+        return nombre_protocolo(por_id[k]) if k in por_id else k
+    temas = sorted(({"caso_id": k, "protocolo": _nombre(k),
                      "veces": v if v >= MINIMO_GRUPO else None} for k, v in cuenta.items()),
                    key=lambda x: -(cuenta[x["caso_id"]]))
     nombre = None

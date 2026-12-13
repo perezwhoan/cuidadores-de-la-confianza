@@ -29,3 +29,8 @@ SESIONES_PARA_CERTIFICAR = 3
 UMBRAL_VALIDADOR = 0.8   # con 80 % de dominio sostenido, la habilidad sube de nivel
 
 CORS_ORIGENES = [o.strip() for o in os.getenv("CORS_ORIGENES", "http://localhost:5173,http://127.0.0.1:5173").split(",") if o.strip()]
+
+# Croma: API de datos oficiales del Estado colombiano, con servidor MCP. Amador la usa para verificar en la fuente
+# oficial las normas que menciona el ciudadano. El token va en la variable CROMA_API_KEY (la pone Juan; nunca en el
+# código ni en el repo). Sin token, Amador muestra la tarjeta «Verificar con Croma» y no afirma nada de la norma.
+CROMA_MCP_URL = os.getenv("CROMA_MCP_URL", "https://api.croma.run/mcp")
