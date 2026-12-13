@@ -72,3 +72,22 @@
 .am-tu-txt, .av-hacia-amador-txt { display: flex; flex-direction: column; gap: 4px; flex: 1; min-width: 0; }
 .am-tu-txt b, .av-hacia-amador-txt b { font-size: 15px; }
 .am-tu-txt > span, .av-hacia-amador-txt > span { font-size: 12.5px; color: var(--gris); }
+
+/* ------------------------------------------------------------------ Croma: verificar normas en la fuente oficial */
+.am-croma { margin: 12px 0 2px; border: 2px solid var(--negro); border-radius: 14px; padding: 10px 12px; background: var(--blanco); }
+.am-croma.pend { background: #fff8e8; }
+.am-croma.ok { background: #effbf5; border-color: #00714a; }
+.am-croma-cab { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; }
+.am-croma-et { background: var(--negro); color: var(--blanco); font-size: 10.5px; font-weight: 900; text-transform: uppercase;
+  letter-spacing: .5px; padding: 4px 8px; border-radius: 999px; }
+.am-croma.ok .am-croma-et { background: #00714a; }
+.am-croma-quien { font-size: 12px; font-weight: 800; color: var(--gris); }
+.am-croma.ok .am-croma-quien { color: #00714a; }
+.am-croma-txt { margin: 8px 0 4px; font-size: 13px; }
+.am-croma-lista { margin: 6px 0 0; padding-left: 18px; }
+.am-croma-lista li { margin: 4px 0; }
+.am-croma-lista li > span { display: block; font-size: 12.5px; }
+.am-croma-titulo { color: var(--gris); }
+.am-croma-nota { color: var(--rojo); font-weight: 700; }
+.am-croma-fuente { color: var(--gris); }
+.am-croma-fuente a { font-weight: 800; }

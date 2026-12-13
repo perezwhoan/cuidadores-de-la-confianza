@@ -3,7 +3,7 @@
 // La conversación no se guarda en el servidor: vive en esta pantalla.
 import { useEffect, useRef, useState } from "react";
 import { getAvatar, type AvatarData } from "../api_bienestar";
-import { getAmador, hablarConAmador, type AmadorInicio, type MensajeAmador, type RespuestaAmador } from "../api_amador";
+import { getAmador, hablarConAmador, type AmadorInicio, type BloqueCroma, type MensajeAmador, type RespuestaAmador } from "../api_amador";
 import { Cargando, Falla, Progreso, Volver } from "../componentes";
 import { AmadorSVG, AvatarSVG, textoHaciaAmador } from "./Avatar";
 import "../estilos_amador.css";
@@ -23,6 +23,47 @@ export function AmadorBoton({ ir }: { ir: (r: string) => void }) {
 
 type Turno = { quien: "yo"; texto: string } | { quien: "amador"; r: RespuestaAmador };
 
+/** «Verificar con Croma»: la norma que mencionó el ciudadano y quién la verificó. Sin la fuente oficial no se afirma nada. */
+function TarjetaCroma({ c }: { c: BloqueCroma }) {
+  const ok = c.estado === "verificado";
+  return (
+    <div className={`am-croma ${ok ? "ok" : "pend"}`}>
+      <div className="am-croma-cab">
+        <span className="am-croma-et">{ok ? "Verificado con Croma" : "Verificar con Croma"}</span>
+        <span className="am-croma-quien">{c.quien}</span>
+      </div>
+      {ok ? (
+        <ul className="am-croma-lista">
+          {c.verificaciones.map((v, i) => (
+            <li key={i}>
+              <b>{v.norma}</b>
+              {v.encontrada ? (<>
+                <span>{v.que_dice}</span>
+                <span className="am-croma-fuente">Fuente oficial: {v.fuente}{v.enlace && <> · <a href={v.enlace} target="_blank" rel="noreferrer">ver la norma</a></>}</span>
+              </>) : <span className="am-croma-fuente">No se encontró en la fuente oficial: por verificar.</span>}
+            </li>
+          ))}
+        </ul>
+      ) : (<>
+        <p className="am-croma-txt">El ciudadano mencionó:</p>
+        <ul className="am-croma-lista">
+          {c.normas.map((n) => (
+            <li key={n.clave}>
+              <b>{n.nombre}</b>
+              {n.titulo_oficial && <span className="am-croma-titulo">Título oficial: «{n.titulo_oficial}»</span>}
+              {n.nota && <span className="am-croma-nota">{n.nota}</span>}
+              <span className="am-croma-fuente">Dónde verificarla: {n.fuente_sugerida}</span>
+            </li>
+          ))}
+        </ul>
+        <p className="am-croma-txt">{c.aviso} No le confirmes ni le niegues lo que dice hasta verificarla.</p>
+      </>)}
+      <h4>Qué decirle {ok ? "sobre la norma" : "mientras tanto"}</h4>
+      <p className="am-decir">{c.que_decir}</p>
+    </div>
+  );
+}
+
 function TarjetaRespuesta({ r, ir }: { r: RespuestaAmador; ir: (x: string) => void }) {
   return (
     <div className="am-resp">
@@ -33,6 +74,7 @@ function TarjetaRespuesta({ r, ir }: { r: RespuestaAmador; ir: (x: string) => vo
         </div>
       )}
       <p className="am-resp-txt">{r.respuesta}</p>
+      {r.croma && <TarjetaCroma c={r.croma} />}
       <h4>Qué hacer ya</h4>
       <ol className="am-pasos">{r.pasos.map((p, i) => <li key={i}>{p}</li>)}</ol>
       <h4>Qué decir</h4>
@@ -51,6 +93,7 @@ function TarjetaRespuesta({ r, ir }: { r: RespuestaAmador; ir: (x: string) => vo
         <span><b>{r.protocolo.nombre}</b><br /><span>{r.protocolo.fuente} · Ver la guía →</span></span>
       </a>
       <p className={`am-quien ${r.proveedor}`}>Respondió: {r.quien_respondio}</p>
+      {r.croma && <p className={`am-quien ${r.croma.estado === "verificado" ? "claude" : ""}`}>Norma: {r.croma.quien}</p>}
     </div>
   );
 }

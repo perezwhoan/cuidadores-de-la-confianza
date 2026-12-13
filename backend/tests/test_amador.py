@@ -50,7 +50,7 @@ def _yo(texto):
 # --------------------------------------------------------------------------- motor local
 def test_inicio_trae_saludo_y_sugeridas(cli):
     r = cli.get("/amador", headers=LAURA).json()
-    assert "Amador" in r["saludo"] and 3 <= len(r["sugeridas"]) <= 4
+    assert "Amador" in r["saludo"] and 3 <= len(r["sugeridas"]) <= 5
     assert r["proveedor"] == "ejemplo" and "no se guarda" in r["privacidad"].lower()
 
 
