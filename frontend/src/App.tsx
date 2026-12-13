@@ -9,6 +9,7 @@ import { PanelEntidad, PanelDistrito } from "./vistas/Paneles";
 import { Reto, RUTAS_RETO } from "./vistas/Reto";
 import { Conversacion } from "./vistas/Conversacion";
 import { Bienestar, VISTAS_BIENESTAR } from "./vistas/Bienestar";
+import { Amador, RUTA_AMADOR } from "./vistas/Amador";
 
 // Navegación por hash: #/inicio, #/practica, #/guias/C3-1.1, #/entidad, #/distrito …
 function useRuta(): [string[], (r: string) => void] {
@@ -53,6 +54,7 @@ export default function App() {
   else if (RUTAS_RETO.includes(vista)) cuerpo = <Reto vista={vista} param={param} yo={yo} ir={ir} alCambiar={cargarYo} />;
   else if (yo.rol === "secretaria" && vista !== "entidad") cuerpo = <PanelDistrito ir={ir} />;
   else if (vista === "entidad" || yo.rol === "enlace") cuerpo = <PanelEntidad entidadId={param ?? yo.entidad?.id ?? ""} yo={yo} ir={ir} />;
+  else if (vista === RUTA_AMADOR) cuerpo = <Amador ir={ir} />;
   else if (vista === "practica") cuerpo = <Practica ir={ir} habilidad={param} alTerminar={cargarYo} />;
   else if (vista === "conversa") cuerpo = <Conversacion ir={ir} habilidad={param} alTerminar={cargarYo} />;
   else if (vista === "repaso") cuerpo = <Repaso ir={ir} alTerminar={cargarYo} />;

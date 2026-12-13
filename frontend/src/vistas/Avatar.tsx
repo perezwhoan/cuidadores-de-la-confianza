@@ -5,8 +5,23 @@ import { getPerfil } from "../api";
 import { accesoriosVistos, getAvatar, guardarAvatar, marcarVistos, type AvatarData } from "../api_bienestar";
 import { Cargando, Falla, Progreso, Volver } from "../componentes";
 import "../estilos_bienestar.css";
+import "../estilos_amador.css";
 
 const ROJO = "#E4032F", ROJO_OSC = "#B8022A", AMARILLO = "#FAB62D", NEGRO = "#202729", VERDE = "#01B973";
+
+/** Amador, el embajador: el mismo personaje con todo desbloqueado (más el corazón, que es solo suyo).
+ *  Los audífonos no van porque comparten la cabeza con la gorra. */
+export const AMADOR = { color: AMARILLO, accesorios: ["capa", "chaqueta", "gafas", "gorra", "medalla", "megafono", "corazon"] };
+
+/** Amador dibujado con el mismo sistema del avatar. */
+export function AmadorSVG({ tam = 120, animado = true }: { tam?: number; animado?: boolean }) {
+  return <AvatarSVG color={AMADOR.color} accesorios={AMADOR.accesorios} tam={tam} animado={animado} titulo="Amador, el embajador" />;
+}
+
+/** «Vas 3 de 7 hacia Amador»: cuánto le falta al avatar del cuidador para verse como Amador. */
+export function textoHaciaAmador(desbloqueados: number, total: number) {
+  return desbloqueados >= total ? "¡Ya eres Amador!" : `Vas ${desbloqueados} de ${total} hacia Amador`;
+}
 
 /** El personaje. `color` es el hex del cuerpo; `accesorios`, los códigos puestos. */
 export function AvatarSVG({ color, accesorios, tam = 120, animado = true, titulo }: {
@@ -85,6 +100,11 @@ export function AvatarSVG({ color, accesorios, tam = 120, animado = true, titulo
             <circle cx="43" cy="88" r="3.5" fill={NEGRO} />
           </g>
         )}
+        {/* corazón: Amador «le pone amor» (no se desbloquea: es la meta) */}
+        {a.has("corazon") && (
+          <path d="M78 101 C70 95 68 90 72 87 C75 85 78 87 78 89 C78 87 81 85 84 87 C88 90 86 95 78 101 Z"
+            fill="#fff" stroke={NEGRO} strokeWidth="2" strokeLinejoin="round" />
+        )}
         {/* medalla de constancia */}
         {a.has("medalla") && (
           <g stroke={NEGRO} strokeWidth="2">
@@ -137,6 +157,7 @@ export function AvatarPasaporte() {
     <div className="av-pasaporte">
       <AvatarSVG color={d.colores[d.color]} accesorios={d.accesorios} tam={64} animado={false} />
       <span>{d.desbloqueados} de {d.total} accesorios</span>
+      <span>{textoHaciaAmador(d.desbloqueados, d.total)}</span>
     </div>
   );
 }
@@ -191,6 +212,15 @@ export function AvatarVista({ ir }: { ir: (r: string) => void }) {
           ))}
         </div>
       </div>
+
+      <button className="tarjeta av-hacia-amador" onClick={() => ir("amador")}>
+        <span className="av-hacia-amador-fig" aria-hidden="true"><AmadorSVG tam={56} animado={false} /></span>
+        <span className="av-hacia-amador-txt">
+          <b>{textoHaciaAmador(libres, d.total)}</b>
+          <span>Amador, el embajador, es este mismo personaje con todo desbloqueado. Cada accesorio te acerca. Toca para hablar con él.</span>
+          <Progreso valor={(libres / d.total) * 100} color="amarillo" />
+        </span>
+      </button>
 
       <div className="tarjeta">
         <div className="fila entre"><h3>Accesorios</h3><span className="sub">{libres} de {d.total}</span></div>
