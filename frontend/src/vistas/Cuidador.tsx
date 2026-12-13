@@ -3,6 +3,9 @@ import { api, NOMBRE_HAB, type Habilidad, type Recomendacion, type Yo } from "..
 import { Cargando, Falla, Progreso, Volver, pct1 } from "../componentes";
 import { RetoInicio } from "./Reto";
 import { AccesoRespira, AvatarPasaporte, AvatarSaludo } from "./Bienestar";
+import { Buscador } from "./Buscador";
+import { AccesoMalla } from "./Malla";
+import { AmadorSVG } from "./Avatar";
 
 const HABS: Habilidad[] = ["tecnica", "socioemocional", "estrategica"];
 
@@ -24,12 +27,13 @@ export function Inicio({ yo, ir }: { yo: Yo; ir: (r: string) => void }) {
       </div>
 
       {/* Portal: buscador arriba y tres botones en caliente (comentarios C2 y C3 del equipo) */}
-      {/* [BUSCADOR] lo pone la integración de la ronda 2 */}
+      <Buscador ir={ir} />
       <nav className="calientes" aria-label="Accesos rápidos">
         <button className="caliente" onClick={() => ir("guias")}><i aria-hidden="true">G</i><b>Guías</b><span>Los protocolos del Manual, paso a paso</span></button>
         <button className="caliente malla" onClick={() => ir("malla")}><i aria-hidden="true">M</i><b>Malla</b><span>Tu ruta de estudio y tu próxima parada</span></button>
-        <button className="caliente amador" onClick={() => ir("amador")}><i aria-hidden="true">A</i><b>Amador</b><span>El embajador te ayuda en una situación difícil</span></button>
+        <button className="caliente amador" onClick={() => ir("amador")}><i aria-hidden="true"><AmadorSVG tam={34} animado={false} /></i><b>Amador</b><span>El embajador te ayuda en una situación difícil</span></button>
       </nav>
+      <AccesoMalla ir={ir} />
       <AccesoRespira ir={ir} />
 
       {/* Práctica del día: lo principal */}
