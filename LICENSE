@@ -20,9 +20,3 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
----
-La licencia MIT cubre el código de este repositorio. No cubre los logos de la
-Alcaldía Mayor de Bogotá, la Secretaría General ni «Cuidadores de la Confianza»
-(`frontend/src/assets/oficial/`), que son de sus titulares y se usan solo para
-presentar este prototipo; tampoco los contenidos del Manual de Servicio a la
-Ciudadanía v3, que se citan parafraseados como fuente.
