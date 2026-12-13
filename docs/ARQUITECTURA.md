@@ -10,7 +10,7 @@ Una sola plataforma donde la **Secretaría General** gobierna el entrenamiento, 
 |---|---|
 | **Distrito** (Secretaría General) | Núcleo común: 26 casos del Manual con su rúbrica, plan de estudios por niveles (*Reconocer · Vivir · Potenciar*), IA de práctica, reglas de certificación y panel distrital |
 | **Entidad** (enlace) | Paquete propio (misión, trámites, situaciones frecuentes), sesiones propias con asistencia por código, plan de sesión asistido por IA y panel con su meta |
-| **Cuidador** | Práctica del día (respuesta única o conversación), repaso a los 14 y 90 días, guías visuales, ayuda en caliente, «me pasó esto», Respira, avatar e insignias, su posición y su pasaporte |
+| **Cuidador** | Buscador, las tres puertas (Guías, Malla y Amador), práctica del día (respuesta única o conversación), repaso a los 14 y 90 días, guías visuales, ayuda en caliente, «me pasó esto», Respira, avatar e insignias, su posición y su pasaporte |
 
 1. **Baja el contenido** (Secretaría → entidad → cuidador).
 2. **El contexto de la entidad alimenta a la IA:** cada práctica parte de un caso oficial con su rúbrica; la IA lo adapta a la entidad y al canal, y la rúbrica sigue siendo la del Manual, así que los resultados se pueden comparar.
@@ -26,6 +26,9 @@ backend/   Python + FastAPI + SQLAlchemy
            ├─ rutas_reto.py      tu posición, encuesta antes/después, sesiones con código o QR, reservas
            ├─ rutas_ia.py        práctica conversacional, plan de sesión para la entidad, banco por temas
            ├─ rutas_bienestar.py Respira (uso solo agregado) y avatar
+           ├─ rutas_malla.py     Malla: la ruta de estudio como mapa de troncales (datos en data/malla.json)
+           ├─ rutas_buscador.py  buscador del Manual con sinónimos, registro agregado y alerta roja
+           ├─ rutas_amador.py    Amador, el embajador: chat para situaciones difíciles anclado en el protocolo
            ├─ ia.py / ia_asistentes.py   proveedor de IA intercambiable con respaldo local
            └─ indicadores.py     los 4 indicadores del reto y fichas CSV/JSON
 api/       entrada para Vercel (monta la API en /api)
