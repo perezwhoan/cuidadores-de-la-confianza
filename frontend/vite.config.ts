@@ -9,7 +9,8 @@ export default defineConfig({
     allowedHosts: [".app.github.dev"],
     proxy: {
       "/api": {
-        target: "http://localhost:8000",
+        // API_DESTINO deja correr varias copias a la vez (cada una con su backend); por defecto, el 8000.
+        target: process.env.API_DESTINO ?? "http://localhost:8000",
         changeOrigin: true,
         rewrite: (ruta) => ruta.replace(/^\/api/, ""),
       },
