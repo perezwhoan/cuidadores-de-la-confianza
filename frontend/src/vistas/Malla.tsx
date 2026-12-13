@@ -1,5 +1,6 @@
-// Malla: la malla curricular dibujada como un mapa de troncales (malla curricular = malla vial).
+// Malla: la malla curricular dibujada como un mapa de transporte (malla curricular y malla vial).
 // Cada troncal es un enfoque, cada estación un tema y cada portal una sesión en vivo o presencial.
+// El nombre visible es el tema: `corto` en el mapa y `tema` completo en la lista y el detalle.
 // Las estaciones hechas quedan rellenas: así se ven los huecos («mi malla está toda sombreada»).
 import { useEffect, useRef, useState } from "react";
 import { NOMBRE_HAB } from "../api";
@@ -13,7 +14,7 @@ export const RUTA_MALLA = "malla";
 const ESTADO: Record<EstadoEstacion, string> = { hecha: "Hecha", en_curso: "En curso", por_hacer: "Por hacer" };
 const MODALIDAD = { en_vivo: "Sesión en vivo", presencial: "Sesión presencial" };
 
-// Texto legible sobre fondo claro para colores muy claros (el amarillo de Suba).
+// Texto legible sobre fondo claro para colores muy claros (el amarillo de lo socioemocional).
 function tinta(hex: string) {
   const n = parseInt(hex.slice(1), 16);
   const lum = (0.299 * (n >> 16) + 0.587 * ((n >> 8) & 255) + 0.114 * (n & 255)) / 255;
@@ -21,11 +22,11 @@ function tinta(hex: string) {
 }
 
 // ------------------------------------------------------------ geometría del mapa (esquema, no geografía)
-const W = 1310, H = 690;
+const W = 1310, H = 790;
 const HX = 70;            // el intercambio central
 const X0 = 232, GAP = 60; // primera estación de cada troncal y distancia entre estaciones
-const Y0 = 120, FILA = 120;
-const ORDEN = ["SUB", "C80", "C26", "AME", "CAR"];   // de norte a sur, como en la ciudad
+const Y0 = 135, FILA = 140; // las etiquetas (temas cortos, inclinadas) caben entre una troncal y la de arriba
+const ORDEN = ["SUB", "C80", "C26", "AME", "CAR"];   // orden de las filas, de arriba abajo (por id; la base va al centro)
 
 // El nombre del intercambio va en dos líneas, encima, donde no pasan las troncales.
 function partir(s: string) {
@@ -84,13 +85,13 @@ export function Malla({ ir }: { ir: Ir }) {
     <div className="malla-ancho">
       <Volver onClick={() => ir("inicio")} />
       <h1 className="titulo-grande">Malla</h1>
-      <p className="sub malla-intro">Tu mapa de estudios. Cada <b>troncal</b> es un enfoque, cada <b>estación</b> un tema y cada <b>portal</b> una sesión en vivo o presencial. Lo que ya hiciste queda relleno.</p>
+      <p className="sub malla-intro">Tu mapa de estudios, dibujado como un mapa de transporte. Cada <b>troncal</b> es un enfoque, cada <b>estación</b> un tema y cada <b>portal</b> una sesión en vivo o presencial. Lo que ya hiciste queda relleno.</p>
 
       {m.proxima ? (
         <div className="tarjeta amarilla malla-proxima">
           <div className="malla-proxima-txt">
             <span className="etiqueta">Tu próxima parada</span>
-            <h2>{m.proxima.estacion} <span className="malla-tema">· {m.proxima.tema}</span></h2>
+            <h2>{m.proxima.tema}</h2>
             <p>Troncal <b>{m.proxima.troncal}</b>. {m.proxima.motivo}</p>
           </div>
           <button className="btn negro" onClick={() => elegir(m.proxima!.estacion_id)}>Ver la estación</button>
@@ -130,7 +131,6 @@ export function Malla({ ir }: { ir: Ir }) {
       {tAbierta && <Ruta t={tAbierta} sel={sel} proxima={m.proxima?.estacion_id} onElegir={elegir} />}
 
       <div className="tarjeta malla-nota">
-        <p><span className="etiqueta clara">Borrador</span> {m.nota}</p>
         <p><b>Cómo se calcula:</b> {m.como_se_calcula}</p>
         <p className="sub">Fuentes: {m.fuentes.join(" · ")}. Ciclos del Plan Anual 2026: {Object.values(m.ciclos).join(", ")}.</p>
       </div>
@@ -153,7 +153,7 @@ function Mapa({ m, sel, onElegir }: { m: MallaDatos; sel: string | null; onElegi
       ))}
       {puntos.map(({ t, e, x, y, hub }) => {
         const activa = sel === e.id;
-        const lbl = `${e.estacion}: ${e.tema}. ${ESTADO[e.estado]}.`;
+        const lbl = `${e.tema}. ${ESTADO[e.estado]}.`;
         return (
           <g key={e.id} className="malla-est" role="button" tabIndex={0} aria-label={lbl} aria-pressed={activa}
              onClick={() => onElegir(e.id)} onKeyDown={(ev) => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); onElegir(e.id); } }}>
@@ -164,11 +164,13 @@ function Mapa({ m, sel, onElegir }: { m: MallaDatos; sel: string | null; onElegi
             <Marca x={x} y={y} color={t.color} estado={e.estado} portal={e.tipo === "portal"} hub={hub} />
             {hub ? (
               <text x={x} y={y - 38} textAnchor="middle" className="malla-svg-est fuerte">
-                {partir(e.estacion).map((l, i) => <tspan key={i} x={x} dy={i ? 15 : 0}>{l}</tspan>)}
+                {partir(e.corto).map((l, i) => <tspan key={i} x={x} dy={i ? 15 : 0}>{l}</tspan>)}
               </text>
             ) : (
-              <text x={x + 3} y={y - 17} transform={`rotate(-40 ${x + 3} ${y - 17})`}
-                    className={`malla-svg-est ${e.estado === "hecha" ? "fuerte" : ""} ${e.tipo === "portal" ? "portal" : ""}`}>{e.estacion}</text>
+              // la etiqueta de la próxima parada arranca fuera del anillo que la marca
+              <text x={x + (proxima === e.id ? 9 : 3)} y={y - (proxima === e.id ? 22 : 17)}
+                    transform={`rotate(-40 ${x + (proxima === e.id ? 9 : 3)} ${y - (proxima === e.id ? 22 : 17)})`}
+                    className={`malla-svg-est ${e.estado === "hecha" ? "fuerte" : ""} ${e.tipo === "portal" ? "portal" : ""}`}>{e.corto}</text>
             )}
           </g>
         );
@@ -216,9 +218,8 @@ function Detalle({ t, e, m, ir, onCerrar }: { t: Troncal; e: Estacion; m: MallaD
     <div className="tarjeta malla-detalle" style={{ borderLeftColor: t.color }}>
       <div className="malla-detalle-cab">
         <div>
-          <span className="malla-tnombre" style={{ color: tinta(t.color) }}>Troncal {t.troncal} · {t.enfoque}</span>
-          <h2>{e.estacion}</h2>
-          <p className="malla-detalle-tema">{e.tema}</p>
+          <span className="malla-tnombre" style={{ color: tinta(t.color) }}>{t.troncal} · {t.enfoque}</span>
+          <h2>{e.tema}</h2>
         </div>
         <button className="malla-cerrar" onClick={onCerrar} aria-label="Cerrar el detalle">×</button>
       </div>
@@ -263,7 +264,7 @@ function Detalle({ t, e, m, ir, onCerrar }: { t: Troncal; e: Estacion; m: MallaD
 function Ruta({ t, sel, proxima, onElegir }: { t: Troncal; sel: string | null; proxima?: string; onElegir: (id: string) => void }) {
   return (
     <div className="tarjeta malla-ruta">
-      <p className="malla-tnombre" style={{ color: tinta(t.color) }}>Troncal {t.troncal}</p>
+      <p className="malla-tnombre" style={{ color: tinta(t.color) }}>{t.troncal} · {t.enfoque}</p>
       <p className="sub">{t.descripcion}</p>
       <ol style={{ ["--linea" as string]: t.color }}>
         {t.estaciones.map((e) => (
@@ -271,8 +272,8 @@ function Ruta({ t, sel, proxima, onElegir }: { t: Troncal; sel: string | null; p
             <button className={`malla-paso ${sel === e.id ? "activa" : ""}`} onClick={() => onElegir(e.id)}>
               <svg width="34" height="26" viewBox="-17 -13 34 26" aria-hidden><Marca x={0} y={0} color={t.color} estado={e.estado} portal={e.tipo === "portal"} /></svg>
               <span>
-                <b>{e.estacion}</b>{proxima === e.id && <span className="etiqueta roja malla-aqui">Próxima parada</span>}
-                <small>{e.tema} · {ESTADO[e.estado]}</small>
+                <b>{e.tema}</b>{proxima === e.id && <span className="etiqueta roja malla-aqui">Próxima parada</span>}
+                <small>{e.tipo === "portal" && e.modalidad ? `${MODALIDAD[e.modalidad]} · ` : e.protocolos.length ? "Protocolo del Manual · " : ""}{ESTADO[e.estado]}</small>
               </span>
             </button>
           </li>
@@ -298,7 +299,7 @@ export function AccesoMalla({ ir }: { ir: Ir }) {
       </span>
       <span>
         <b>Malla</b>
-        <small>{m?.proxima ? `Tu próxima parada: ${m.proxima.estacion} · ${m.proxima.tema}` : "Tu mapa de estudios por troncales"}</small>
+        <small>{m?.proxima ? `Tu próxima parada: ${m.proxima.tema}` : "Tu mapa de estudios por troncales"}</small>
         {m && <small>{m.resumen.hechas} de {m.resumen.total} estaciones hechas</small>}
       </span>
     </button>

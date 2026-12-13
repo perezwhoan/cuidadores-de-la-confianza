@@ -30,6 +30,29 @@ def test_datos_de_la_malla_cubren_el_manual():
     assert usados == set(casos_por_id())                                   # los 26 protocolos del Manual
     for e in ests:
         assert e["material"] and all(x["sugerido"] for x in e["material"])  # material marcado como sugerido
+        assert "estacion" not in e and e["tema"]                             # el nombre visible es el tema
+        assert 1 <= len(e["corto"].split()) <= 4 and len(e["corto"]) <= 23   # cabe en el mapa sin montarse
+
+
+# Nombres de troncales, estaciones y portales del sistema de transporte que ya no deben aparecer (decisión de Juan).
+NOMBRES_VIEJOS = [
+    "TransMilenio", "Calle 26", "Caracas", "Américas", "Suba", "Calle 80", "Avenida Jiménez", "Jiménez", "El Dorado",
+    "Usme", "Portal de", "Centro Memoria", "Plaza de la Democracia", "Ciudad Universitaria", "Corferias", "Hortúa",
+    "Nariño", "Restrepo", "Olaya", "Quiroga", "Santa Lucía", "San Facón", "Ricaurte", "Zona Industrial", "Puente Aranda",
+    "Carrera 32", "Pradera", "Distrito Grafiti", "Marsella", "Mundo Aventura", "Mandalay", "Banderas", "Transversal 86",
+    "Biblioteca Tintal", "Patio Bonito", "Calle 100", "Puentelargo", "Humedal Córdoba", "Niza", "Calle 127", "Gratamira",
+    "21 Ángeles", "La Campiña", "Escuela Militar", "Carrera 53", "Minuto de Dios", "Carrera 77", "Quirigua", "Helmut",
+]
+
+
+def test_sin_nombres_del_sistema_de_transporte():
+    raiz = DATA.parent.parent
+    archivos = [DATA / "malla.json", raiz / "backend/app/rutas_malla.py", raiz / "frontend/src/vistas/Malla.tsx",
+                raiz / "frontend/src/api_malla.ts", raiz / "frontend/src/estilos_malla.css"]
+    for f in archivos:
+        if f.exists():   # en el contenedor del backend no viene el frontend
+            texto = f.read_text(encoding="utf-8")
+            assert not [n for n in NOMBRES_VIEJOS if n in texto], f.name
 
 
 def test_mi_malla_estados_y_proxima_parada():
@@ -40,7 +63,7 @@ def test_mi_malla_estados_y_proxima_parada():
     assert m["resumen"]["total"] == len(ests)
     assert m["resumen"]["hechas"] == sum(t["avance"]["hechas"] for t in m["troncales"])
     px = m["proxima"]
-    assert px and px["motivo"]
+    assert px and px["motivo"] and px["tema"] and px["corto"] and "estacion" not in px
     assert next(e for e in ests if e["id"] == px["estacion_id"])["estado"] != "hecha"
 
     # practicar un protocolo que no ha hecho cambia su estación

@@ -1,7 +1,8 @@
-"""Malla: la malla curricular de Cuidadores de la Confianza, dibujada como un mapa de troncales.
+"""Malla: la malla curricular de Cuidadores de la Confianza, dibujada como un mapa de transporte.
 
-Cada troncal es un enfoque, cada estación un tema y cada portal una sesión en vivo o presencial.
-El borrador de estaciones vive en `data/malla.json` (se edita ahí, sin tocar código).
+Cada troncal es un enfoque, cada estación un tema y cada portal una sesión en vivo o presencial. El nombre
+visible de cada estación es su tema (`tema`, completo, y `corto`, para el mapa). Los datos viven en
+`data/malla.json` (se editan ahí, sin tocar código; el `id` no se cambia).
 
 Cómo se calcula el estado de cada estación para la persona:
 - **Con protocolo del Manual:** hecha si tiene una práctica de ese protocolo con 60 % o más; en curso si la practicó
@@ -110,7 +111,7 @@ def calcular(db: Session, c: Cuidador) -> dict:
 
 def proxima_parada(todas: list[tuple[dict, dict]], dominio: dict[str, float | None]) -> dict | None:
     def salida(t: dict, e: dict, motivo: str) -> dict:
-        return {"estacion_id": e["id"], "estacion": e["estacion"], "tema": e["tema"], "troncal_id": t["id"],
+        return {"estacion_id": e["id"], "tema": e["tema"], "corto": e["corto"], "troncal_id": t["id"],
                 "troncal": t["troncal"], "color": t["color"], "motivo": motivo, "enlace": e["enlace"]}
 
     # 1. lo que ya empezó y le falta aprobar
@@ -126,7 +127,7 @@ def proxima_parada(todas: list[tuple[dict, dict]], dominio: dict[str, float | No
                 d = dominio.get(h)
                 porque = (f"vas en {round(100 * d)} %, lo más bajo de tus tres habilidades" if d is not None
                           else "todavía no la has practicado")
-                return salida(t, e, f"Es la siguiente en la troncal {t['troncal']} y refuerza {LO[h]}: {porque}.")
+                return salida(t, e, f"Es la siguiente en la troncal «{t['troncal']}» y refuerza {LO[h]}: {porque}.")
     # 3. lo que quede (temas y portales)
     for t, e in todas:
         if e["estado"] != "hecha":
