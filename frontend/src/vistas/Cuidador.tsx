@@ -16,11 +16,20 @@ export function Inicio({ yo, ir }: { yo: Yo; ir: (r: string) => void }) {
   return (
     <>
       <AvatarSaludo ir={ir} />
+      <span className="portal-nombre">Portal de Cuidadores de la Confianza</span>
       <p className="titulo-grande">¡Hola, {nombre}!</p>
       <div className="fila" style={{ gap: 14, margin: "6px 0 2px" }}>
         <div><span className="cifra roja">{yo.racha}</span> <span className="sub">días seguidos</span></div>
         <div><span className="cifra verde">{yo.puntos}</span> <span className="sub">puntos</span></div>
       </div>
+
+      {/* Portal: buscador arriba y tres botones en caliente (comentarios C2 y C3 del equipo) */}
+      {/* [BUSCADOR] lo pone la integración de la ronda 2 */}
+      <nav className="calientes" aria-label="Accesos rápidos">
+        <button className="caliente" onClick={() => ir("guias")}><i aria-hidden="true">G</i><b>Guías</b><span>Los protocolos del Manual, paso a paso</span></button>
+        <button className="caliente malla" onClick={() => ir("malla")}><i aria-hidden="true">M</i><b>Malla</b><span>Tu ruta de estudio y tu próxima parada</span></button>
+        <button className="caliente amador" onClick={() => ir("amador")}><i aria-hidden="true">A</i><b>Amador</b><span>El embajador te ayuda en una situación difícil</span></button>
+      </nav>
       <AccesoRespira ir={ir} />
 
       {/* Práctica del día: lo principal */}
@@ -67,8 +76,8 @@ export function Inicio({ yo, ir }: { yo: Yo; ir: (r: string) => void }) {
       </div>
 
       <div className="grilla">
-        <button className="acceso" onClick={() => ir("guias")}><b>Guías visuales</b><span>Los protocolos del Manual, paso a paso</span></button>
         <button className="acceso" onClick={() => ir("ayuda")}><b>Ayuda en caliente</b><span>¿Qué hago ya? Tarjeta de decisión</span></button>
+        <button className="acceso" onClick={() => ir("trayectoria")}><b>Mi trayectoria</b><span>Tu pasaporte del Cuidador</span></button>
         <button className="acceso" onClick={() => ir("reporte")}><b>Me pasó esto</b><span>Cuéntalo y ayuda a mejorar</span></button>
         <button className="acceso" onClick={() => ir("embajadores")}><b>Embajadores</b><span>Lo que hace todo el Distrito</span></button>
       </div>

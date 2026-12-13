@@ -180,3 +180,15 @@ tr.destacada td { background: var(--amarillo-claro); font-weight: 700; }
 .cifras-inst b { display: block; font-size: 26px; font-weight: 900; color: var(--rojo); line-height: 1; }
 .cifras-inst span { font-size: 12.5px; color: var(--gris); }
 @media (max-width: 760px) { .hero-inst-in { grid-template-columns: 1fr; } .hero-titulo { font-size: 28px; } .cifras-inst { grid-template-columns: 1fr; } }
+
+/* Portal · inicio de la ronda 2: tres botones en caliente */
+.portal-nombre { display: inline-block; font-size: 11.5px; font-weight: 900; letter-spacing: .6px; text-transform: uppercase; color: var(--rojo); margin-top: 6px; }
+.calientes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 12px 0; }
+.caliente { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; background: var(--blanco); border: 2px solid var(--negro); border-radius: var(--radio); padding: 12px; box-shadow: var(--sombra); cursor: pointer; text-align: left; font: inherit; color: var(--negro); }
+.caliente i { font-style: normal; font-weight: 900; font-size: 18px; width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; background: var(--negro); color: var(--blanco); }
+.caliente.malla i { background: var(--rojo); }
+.caliente.amador i { background: var(--amarillo); color: var(--negro); }
+.caliente b { font-size: 16px; }
+.caliente span { font-size: 12px; color: var(--gris); line-height: 1.3; }
+.caliente:focus-visible { outline: 3px solid var(--amarillo); outline-offset: 2px; }
+@media (max-width: 420px) { .caliente span { display: none; } .caliente { align-items: center; text-align: center; padding: 10px 6px; } }
