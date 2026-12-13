@@ -41,6 +41,7 @@ from .rutas_bienestar import router as _router_bienestar  # noqa: E402  (bienest
 app.include_router(_router_bienestar)
 app.mount("/static", StaticFiles(directory=config.STATIC), name="static")
 from .rutas_reto import router as _router_reto; app.include_router(_router_reto)   # frente «reto»: posición, encuesta y asistencia
+from .rutas_buscador import router as _router_buscador; app.include_router(_router_buscador)   # buscador y alertas (ronda 2)
 
 
 # --------------------------------------------------------------------------- identidad
