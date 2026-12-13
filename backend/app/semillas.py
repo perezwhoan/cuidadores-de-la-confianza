@@ -24,6 +24,7 @@ from .practica import INSIGNIAS
 from .modelos_reto import sembrar_reto   # frente «reto»: agenda, asistencia con código y reservas
 from . import semillas_ia  # frente IA: tabla de conversación y reportes de ejemplo
 from .modelos_bienestar import sembrar_bienestar  # noqa: E402  (crea las tablas de bienestar y su semilla)
+from .modelos_buscador import sembrar_buscador  # noqa: E402  (registro de búsquedas de ejemplo, ronda 2)
 
 HOY = date(2026, 12, 12)   # fecha del demo (el reloj del evento)
 _ALIAS = {"Secretaría General Alcaldía Mayor de Bogotá": "SG"}
@@ -73,6 +74,7 @@ def reiniciar() -> None:
 
 def sembrar(db: Session) -> bool:
     if db.execute(select(Entidad).limit(1)).first():
+        sembrar_buscador(db)   # una base que ya existía también recibe las búsquedas de ejemplo (solo si está vacía)
         return False
     rnd = random.Random(42)
 
@@ -202,4 +204,5 @@ def sembrar(db: Session) -> bool:
     sembrar_reto(db)
     semillas_ia.sembrar_reportes(db, HOY)
     sembrar_bienestar(db)
+    sembrar_buscador(db)
     return True

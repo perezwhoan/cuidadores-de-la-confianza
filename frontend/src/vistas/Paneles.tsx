@@ -5,6 +5,7 @@ import { SesionDelDia } from "./Reto";
 import { AsistentePlan } from "./AsistentePlan";
 import { BancoTemas } from "./BancoTemas";
 import { RespiraPanel } from "./Bienestar";
+import { AlertasBusqueda } from "./AlertasBusqueda";
 
 const HABS: Habilidad[] = ["tecnica", "socioemocional", "estrategica"];
 
@@ -127,6 +128,7 @@ export function PanelEntidad({ entidadId, yo, ir }: { entidadId: string; yo: Yo;
       <p className="titulo-grande">{d.entidad.nombre}</p>
       <p className="sub">Tablero público (corte 11/26): <b>{d.entidad.listos_tablero_11_26}</b> servidores listos para certificarse. Abajo, los datos del prototipo (de ejemplo).</p>
       {d.paquete && <div className="aviso" style={{ margin: "10px 0" }}><b>Línea de base ciudadana:</b> {d.paquete.linea_base_encuesta}</div>}
+      <AlertasBusqueda entidad={d.entidad.id} ir={ir} />
       <SesionDelDia ir={ir} />
       <Kpis k={k} />
       <div className="grilla-4" style={{ alignItems: "start" }}>
@@ -175,6 +177,7 @@ export function PanelDistrito({ ir }: { ir: (r: string) => void }) {
         <div><span className="cifra">{d.total_listos_tablero_11_26.toLocaleString("es-CO")}</span> <b>servidores listos para certificarse</b><br /><span style={{ fontSize: 12.5 }}>{d.fuente_tablero}</span></div>
         <div><span className="cifra">{d.entidades.length}</span> <b>entidades</b></div>
       </div>
+      <AlertasBusqueda entidad={null} ir={ir} />
       <h3 style={{ margin: "18px 0 0" }}>Los cuatro indicadores del reto · entidades piloto (datos de ejemplo)</h3>
       <Kpis k={d.indicadores_distrito} />
       <div className="grilla-4" style={{ alignItems: "start" }}>
